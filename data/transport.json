@@ -1,6 +1,6 @@
 {
   "version": "0.21.3",
-  "generatedAt": "2026-12-19T01:27:17+00:00",
+  "generatedAt": "2026-12-19T01:32:03+00:00",
   "source": "Trafiklab",
   "sourceUrl": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/timetables/",
   "partial": false,
@@ -659,7 +659,7 @@
               "direction": "Segmon",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-19T02:45:00+01:00",
-              "realtime": "2026-12-19T02:51:43+01:00",
+              "realtime": "2026-12-19T02:52:27+01:00",
               "delayMinutes": 7,
               "isRealtime": true,
               "canceled": false,
@@ -779,8 +779,8 @@
               "direction": "Karlstad",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-19T02:40:00+01:00",
-              "realtime": "2026-12-19T02:42:17+01:00",
-              "delayMinutes": 2,
+              "realtime": "2026-12-19T02:43:23+01:00",
+              "delayMinutes": 3,
               "isRealtime": true,
               "canceled": false,
               "platform": "C"
@@ -1090,8 +1090,8 @@
           "id": "740098025",
           "name": "Karlstad",
           "alerts": [
-            "Linje 1 och 4: Hållplats Biltema stängs i riktning mot Bergvik och Ikea från 2 november",
-            "Problem med destinationsskyltarna på våra bussar"
+            "Problem med destinationsskyltarna på våra bussar",
+            "Linje 1 och 4: Hållplats Biltema stängs i riktning mot Bergvik och Ikea från 2 november"
           ],
           "lookupTime": "2026-12-18T00:10+01:00",
           "retained": false,
@@ -1101,23 +1101,11 @@
           "departures": [
             {
               "mode": "bus",
-              "line": "1",
-              "direction": "Campus via Universitetet",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-19T02:29:00+01:00",
-              "realtime": "2026-12-19T02:28:54+01:00",
-              "delayMinutes": 0,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "O"
-            },
-            {
-              "mode": "bus",
               "line": "S",
               "direction": "Jakobsberg via Sjukhuset",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-19T02:32:01+01:00",
-              "realtime": "2026-12-19T02:32:24+01:00",
+              "realtime": "2026-12-19T02:32:09+01:00",
               "delayMinutes": 0,
               "isRealtime": true,
               "canceled": false,
@@ -1129,8 +1117,8 @@
               "direction": "Henstad via Våxnäs",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-19T02:37:00+01:00",
-              "realtime": "2026-12-19T02:37:45+01:00",
-              "delayMinutes": 1,
+              "realtime": "2026-12-19T02:36:12+01:00",
+              "delayMinutes": -1,
               "isRealtime": true,
               "canceled": false,
               "platform": "M"
@@ -1141,9 +1129,9 @@
               "direction": "Ruds bytespunkt",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-19T02:44:00+01:00",
-              "realtime": "2026-12-19T02:44:00+01:00",
+              "realtime": "2026-12-19T02:44:05+01:00",
               "delayMinutes": 0,
-              "isRealtime": false,
+              "isRealtime": true,
               "canceled": false,
               "platform": "O"
             },
@@ -1267,7 +1255,7 @@
           "name": "Skoghall centrum",
           "alerts": [],
           "lookupTime": "2026-12-19T02:26+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-19T04:26+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1280,9 +1268,10 @@
               "scheduled": "2026-12-19T02:25:00+01:00",
               "realtime": "2026-12-19T02:29:15+01:00",
               "delayMinutes": 4,
-              "isRealtime": true,
+              "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1320,7 +1309,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1332,7 +1322,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1344,7 +1335,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1356,7 +1348,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1368,7 +1361,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1380,7 +1374,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1392,7 +1387,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1404,7 +1400,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1416,7 +1413,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1428,7 +1426,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             }
           ]
         }
