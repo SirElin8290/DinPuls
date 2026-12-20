@@ -1,6 +1,6 @@
 {
   "version": "0.21.3",
-  "generatedAt": "2026-12-20T01:57:19+00:00",
+  "generatedAt": "2026-12-20T01:59:37+00:00",
   "source": "Trafiklab",
   "sourceUrl": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/timetables/",
   "partial": false,
@@ -590,19 +590,6 @@
           "departures": [
             {
               "mode": "bus",
-              "line": "860",
-              "direction": "Segmon",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-20T02:45:00+01:00",
-              "realtime": "2026-12-20T02:54:30+01:00",
-              "delayMinutes": 10,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "D",
-              "stale": true
-            },
-            {
-              "mode": "bus",
               "line": "801",
               "direction": "Grums",
               "operator": "Värmlandstrafik",
@@ -999,26 +986,13 @@
           "departures": [
             {
               "mode": "bus",
-              "line": "S",
-              "direction": "Universitetet via Centrum",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-20T02:54:24+01:00",
-              "realtime": "2026-12-20T02:54:24+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "O",
-              "stale": true
-            },
-            {
-              "mode": "bus",
               "line": "7",
               "direction": "Zakrisdal",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-20T03:02:00+01:00",
-              "realtime": "2026-12-20T03:02:00+01:00",
+              "realtime": "2026-12-20T03:02:15+01:00",
               "delayMinutes": 0,
-              "isRealtime": false,
+              "isRealtime": true,
               "canceled": false,
               "platform": "M"
             },
@@ -1040,8 +1014,8 @@
               "direction": "Campus via Universitetet",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-20T03:09:00+01:00",
-              "realtime": "2026-12-20T03:09:20+01:00",
-              "delayMinutes": 0,
+              "realtime": "2026-12-20T03:10:03+01:00",
+              "delayMinutes": 1,
               "isRealtime": true,
               "canceled": false,
               "platform": "O"
@@ -1052,8 +1026,8 @@
               "direction": "Henstad via Våxnäs",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-20T03:17:00+01:00",
-              "realtime": "2026-12-20T03:16:39+01:00",
-              "delayMinutes": 0,
+              "realtime": "2026-12-20T03:16:11+01:00",
+              "delayMinutes": -1,
               "isRealtime": true,
               "canceled": false,
               "platform": "M"
@@ -1885,7 +1859,7 @@
           "name": "Färgelanda centrum",
           "alerts": [],
           "lookupTime": "2026-12-20T02:55+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-20T04:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1900,7 +1874,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1925,7 +1900,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1950,7 +1926,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             }
           ]
         }
