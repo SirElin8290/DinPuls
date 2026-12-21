@@ -1,6 +1,6 @@
 {
   "version": "0.21.3",
-  "generatedAt": "2026-12-21T02:42:03+00:00",
+  "generatedAt": "2026-12-21T02:56:57+00:00",
   "source": "Trafiklab",
   "sourceUrl": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/timetables/",
   "partial": false,
@@ -121,7 +121,7 @@
           "name": "Säffle station",
           "alerts": [],
           "lookupTime": "2026-12-20T22:12+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-21T00:12+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -136,8 +136,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A",
-              "stale": true
+              "platform": "A"
             },
             {
               "mode": "train",
@@ -282,8 +281,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A",
-              "stale": true
+              "platform": "A"
             },
             {
               "mode": "bus",
@@ -1032,9 +1030,11 @@
         {
           "id": "740000217",
           "name": "Grums station",
-          "alerts": [],
+          "alerts": [
+            "Linje 801: Hållplats Biltema stängs i riktning mot Grums från 2 november"
+          ],
           "lookupTime": "2026-12-20T21:56+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-20T23:56+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1049,8 +1049,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "E",
-              "stale": true
+              "platform": "E"
             },
             {
               "mode": "bus",
@@ -1432,11 +1431,35 @@
           "name": "Sunne station",
           "alerts": [],
           "lookupTime": "2026-12-20T16:55+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-20T18:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
+            {
+              "mode": "train",
+              "line": "74",
+              "direction": "Karlstads central",
+              "operator": "Vy Tåg",
+              "scheduled": "2026-12-21T04:49:00+01:00",
+              "realtime": "2026-12-21T04:49:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "1"
+            },
+            {
+              "mode": "train",
+              "line": "74",
+              "direction": "Karlstad",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-21T04:49:00+01:00",
+              "realtime": "2026-12-21T04:49:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "T"
+            },
             {
               "mode": "bus",
               "line": "216",
@@ -1595,7 +1618,8 @@
           "id": "740098025",
           "name": "Karlstad",
           "alerts": [
-            "Linje 801: Hållplats Biltema stängs i riktning mot Grums från 2 november"
+            "Linje 801: Hållplats Biltema stängs i riktning mot Grums från 2 november",
+            "Problem med destinationsskyltarna på våra bussar"
           ],
           "lookupTime": "2026-12-21T00:10+01:00",
           "retained": false,
@@ -1613,7 +1637,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1697,8 +1722,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "O",
-              "stale": true
+              "platform": "O"
             },
             {
               "mode": "bus",
@@ -1710,8 +1734,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "C",
-              "stale": true
+              "platform": "C"
             },
             {
               "mode": "bus",
@@ -1961,9 +1984,9 @@
               "direction": "Tjärnheden Deje",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-21T04:29:00+01:00",
-              "realtime": "2026-12-21T04:29:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
+              "realtime": "2026-12-21T04:30:27+01:00",
+              "delayMinutes": 1,
+              "isRealtime": true,
               "canceled": false,
               "platform": "B"
             },
@@ -1977,8 +2000,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B",
-              "stale": true
+              "platform": "B"
             },
             {
               "mode": "bus",
@@ -2623,7 +2645,7 @@
           "name": "Filipstad busstation",
           "alerts": [],
           "lookupTime": "2026-12-20T21:11+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-20T23:11+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -2638,8 +2660,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "C",
-              "stale": true
+              "platform": "C"
             },
             {
               "mode": "bus",
@@ -2744,7 +2765,7 @@
           "name": "Hagfors busstation",
           "alerts": [],
           "lookupTime": "2026-12-20T21:25+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-20T23:25+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -2759,8 +2780,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B",
-              "stale": true
+              "platform": "B"
             },
             {
               "mode": "bus",
@@ -2987,6 +3007,30 @@
               "isRealtime": false,
               "canceled": false,
               "platform": "B"
+            },
+            {
+              "mode": "train",
+              "line": "74",
+              "direction": "Karlstads central",
+              "operator": "Vy Tåg",
+              "scheduled": "2026-12-21T04:54:00+01:00",
+              "realtime": "2026-12-21T04:54:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "1"
+            },
+            {
+              "mode": "train",
+              "line": "74",
+              "direction": "Karlstad",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-21T04:54:00+01:00",
+              "realtime": "2026-12-21T04:54:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "T"
             },
             {
               "mode": "bus",
