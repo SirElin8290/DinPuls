@@ -1,6 +1,6 @@
 {
   "version": "0.21.3",
-  "generatedAt": "2026-12-25T20:14:53+00:00",
+  "generatedAt": "2026-12-25T20:28:41+00:00",
   "source": "Trafiklab",
   "sourceUrl": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/timetables/",
   "partial": false,
@@ -13,7 +13,7 @@
           "name": "Åmål station",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T21:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -28,7 +28,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "T"
+              "platform": "T",
+              "stale": true
             },
             {
               "mode": "train",
@@ -40,7 +41,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -52,7 +54,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "K"
+              "platform": "K",
+              "stale": true
             }
           ]
         }
@@ -66,7 +69,7 @@
           "name": "Säffle station",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T21:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -94,7 +97,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "F"
+              "platform": "F",
+              "stale": true
             }
           ]
         }
@@ -107,9 +111,9 @@
           "id": "740098286",
           "name": "Bengtsfors",
           "alerts": [],
-          "lookupTime": "2026-12-25T20:40+01:00",
+          "lookupTime": "2026-12-25T21:26+01:00",
           "retained": false,
-          "nextSearchAfter": "2026-12-25T21:25+01:00",
+          "nextSearchAfter": "2026-12-25T23:26+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
@@ -135,8 +139,43 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A",
-              "stale": true
+              "platform": "A"
+            },
+            {
+              "mode": "bus",
+              "line": "740",
+              "direction": "Åmål",
+              "operator": "Västtrafik",
+              "scheduled": "2026-12-26T09:50:00+01:00",
+              "realtime": "2026-12-26T09:50:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "X"
+            },
+            {
+              "mode": "bus",
+              "line": "775",
+              "direction": "Åmål",
+              "operator": "Västtrafik",
+              "scheduled": "2026-12-26T09:55:00+01:00",
+              "realtime": "2026-12-26T09:55:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "A"
+            },
+            {
+              "mode": "bus",
+              "line": "730",
+              "direction": "Uddevalla",
+              "operator": "Västtrafik",
+              "scheduled": "2026-12-26T10:12:00+01:00",
+              "realtime": "2026-12-26T10:12:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "A"
             }
           ]
         }
@@ -216,7 +255,7 @@
           "name": "Årjäng busstation",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T23:10+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -257,7 +296,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -269,7 +309,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -281,7 +322,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             }
           ]
         }
@@ -303,36 +345,12 @@
             {
               "mode": "train",
               "line": "70",
-              "direction": "Charlottenberg",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:12:00+01:00",
-              "realtime": "2026-12-25T21:11:14+01:00",
-              "delayMinutes": -1,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "T"
-            },
-            {
-              "mode": "train",
-              "line": "73",
-              "direction": "Charlottenberg",
-              "operator": "Vy Tåg",
-              "scheduled": "2026-12-25T21:12:00+01:00",
-              "realtime": "2026-12-25T21:12:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "1"
-            },
-            {
-              "mode": "train",
-              "line": "70",
               "direction": "Kristinehamn",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-25T21:47:00+01:00",
-              "realtime": "2026-12-25T21:47:00+01:00",
+              "realtime": "2026-12-25T21:46:32+01:00",
               "delayMinutes": 0,
-              "isRealtime": false,
+              "isRealtime": true,
               "canceled": false,
               "platform": "T"
             },
@@ -495,32 +513,6 @@
           "error": null,
           "departures": [
             {
-              "mode": "train",
-              "line": "71",
-              "direction": "Karlstad",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:11:00+01:00",
-              "realtime": "2026-12-25T21:11:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "T",
-              "stale": true
-            },
-            {
-              "mode": "train",
-              "line": "3976",
-              "direction": "Karlstad Central",
-              "operator": "SJ AB",
-              "scheduled": "2026-12-25T21:11:00+01:00",
-              "realtime": "2026-12-25T21:11:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "",
-              "stale": true
-            },
-            {
               "mode": "bus",
               "line": "801",
               "direction": "Grums",
@@ -570,24 +562,12 @@
           "id": "740000206",
           "name": "Kil station",
           "alerts": [],
-          "lookupTime": "2026-12-25T16:26+01:00",
+          "lookupTime": "2026-12-25T21:26+01:00",
           "retained": false,
-          "nextSearchAfter": "2026-12-25T18:26+01:00",
+          "nextSearchAfter": "2026-12-25T23:26+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
-            {
-              "mode": "train",
-              "line": "74",
-              "direction": "Karlstad",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:29:00+01:00",
-              "realtime": "2026-12-25T21:17:43+01:00",
-              "delayMinutes": -11,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "T"
-            },
             {
               "mode": "train",
               "line": "71",
@@ -596,9 +576,10 @@
               "scheduled": "2026-12-25T21:25:00+01:00",
               "realtime": "2026-12-25T21:25:00+01:00",
               "delayMinutes": 0,
-              "isRealtime": true,
+              "isRealtime": false,
               "canceled": false,
-              "platform": "T"
+              "platform": "T",
+              "stale": true
             },
             {
               "mode": "train",
@@ -610,7 +591,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             },
             {
               "mode": "train",
@@ -623,6 +605,54 @@
               "isRealtime": false,
               "canceled": false,
               "platform": "2"
+            },
+            {
+              "mode": "train",
+              "line": "70",
+              "direction": "Charlottenberg",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:27:00+01:00",
+              "realtime": "2026-12-25T22:27:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "T"
+            },
+            {
+              "mode": "train",
+              "line": "73",
+              "direction": "Charlottenberg",
+              "operator": "Vy Tåg",
+              "scheduled": "2026-12-25T22:27:00+01:00",
+              "realtime": "2026-12-25T22:27:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "3"
+            },
+            {
+              "mode": "train",
+              "line": "73",
+              "direction": "Kristinehamn",
+              "operator": "Vy Tåg",
+              "scheduled": "2026-12-25T22:27:00+01:00",
+              "realtime": "2026-12-25T22:27:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "2"
+            },
+            {
+              "mode": "train",
+              "line": "70",
+              "direction": "Kristinehamn",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:27:00+01:00",
+              "realtime": "2026-12-25T22:27:56+01:00",
+              "delayMinutes": 1,
+              "isRealtime": true,
+              "canceled": false,
+              "platform": "T"
             }
           ]
         }
@@ -635,9 +665,9 @@
           "id": "740000184",
           "name": "Sunne station",
           "alerts": [],
-          "lookupTime": "2026-12-25T20:40+01:00",
+          "lookupTime": "2026-12-25T21:26+01:00",
           "retained": true,
-          "nextSearchAfter": "2026-12-25T21:25+01:00",
+          "nextSearchAfter": "2026-12-25T22:11+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
@@ -691,36 +721,12 @@
           "id": "740000048",
           "name": "Charlottenberg station",
           "alerts": [],
-          "lookupTime": "2026-12-25T19:25+01:00",
-          "retained": false,
-          "nextSearchAfter": "2026-12-25T21:25+01:00",
+          "lookupTime": "2026-12-25T21:26+01:00",
+          "retained": true,
+          "nextSearchAfter": "2026-12-25T22:11+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
-            {
-              "mode": "train",
-              "line": "70",
-              "direction": "Kristinehamn",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:21:00+01:00",
-              "realtime": "2026-12-25T21:21:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "T"
-            },
-            {
-              "mode": "train",
-              "line": "73",
-              "direction": "Kristinehamn",
-              "operator": "Vy Tåg",
-              "scheduled": "2026-12-25T21:21:00+01:00",
-              "realtime": "2026-12-25T21:21:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "1"
-            },
             {
               "mode": "train",
               "line": "73",
@@ -771,105 +777,9 @@
               "line": "S",
               "direction": "Jakobsberg via Sjukhuset",
               "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:12:01+01:00",
-              "realtime": "2026-12-25T21:11:48+01:00",
+              "scheduled": "2026-12-25T21:32:01+01:00",
+              "realtime": "2026-12-25T21:31:55+01:00",
               "delayMinutes": 0,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "M"
-            },
-            {
-              "mode": "bus",
-              "line": "7",
-              "direction": "Zakrisdal",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:12:00+01:00",
-              "realtime": "2026-12-25T21:12:34+01:00",
-              "delayMinutes": 1,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "M"
-            },
-            {
-              "mode": "bus",
-              "line": "3",
-              "direction": "Gruvlyckan via Våxnäs",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:13:00+01:00",
-              "realtime": "2026-12-25T21:12:44+01:00",
-              "delayMinutes": 0,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "M"
-            },
-            {
-              "mode": "bus",
-              "line": "4",
-              "direction": "Edsgatan via Norra Kroppkärr",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:05:00+01:00",
-              "realtime": "2026-12-25T21:12:54+01:00",
-              "delayMinutes": 8,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "O"
-            },
-            {
-              "mode": "bus",
-              "line": "3",
-              "direction": "Västra Stockfallet via Rud",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:14:00+01:00",
-              "realtime": "2026-12-25T21:13:05+01:00",
-              "delayMinutes": -1,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "O"
-            },
-            {
-              "mode": "bus",
-              "line": "4",
-              "direction": "Bergvik Ikea via Gruvlyckan",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:13:00+01:00",
-              "realtime": "2026-12-25T21:14:44+01:00",
-              "delayMinutes": 2,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "M"
-            },
-            {
-              "mode": "bus",
-              "line": "S",
-              "direction": "Välsviken Station via Centrum",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:13:53+01:00",
-              "realtime": "2026-12-25T21:14:44+01:00",
-              "delayMinutes": 1,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "O"
-            },
-            {
-              "mode": "bus",
-              "line": "1",
-              "direction": "Campus via Universitetet",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:14:00+01:00",
-              "realtime": "2026-12-25T21:16:24+01:00",
-              "delayMinutes": 2,
-              "isRealtime": true,
-              "canceled": false,
-              "platform": "O"
-            },
-            {
-              "mode": "bus",
-              "line": "1",
-              "direction": "Skutberget via Våxnäs",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:23:00+01:00",
-              "realtime": "2026-12-25T21:22:13+01:00",
-              "delayMinutes": -1,
               "isRealtime": true,
               "canceled": false,
               "platform": "M"
@@ -880,23 +790,11 @@
               "direction": "Centrum via Stora Torget",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-25T21:31:00+01:00",
-              "realtime": "2026-12-25T21:31:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "O"
-            },
-            {
-              "mode": "bus",
-              "line": "S",
-              "direction": "Jakobsberg via Sjukhuset",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2026-12-25T21:32:01+01:00",
-              "realtime": "2026-12-25T21:31:37+01:00",
-              "delayMinutes": 0,
+              "realtime": "2026-12-25T21:34:13+01:00",
+              "delayMinutes": 3,
               "isRealtime": true,
               "canceled": false,
-              "platform": "M"
+              "platform": "O"
             },
             {
               "mode": "bus",
@@ -904,9 +802,9 @@
               "direction": "Välsviken Station via Centrum",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-25T21:33:53+01:00",
-              "realtime": "2026-12-25T21:33:53+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
+              "realtime": "2026-12-25T21:34:48+01:00",
+              "delayMinutes": 1,
+              "isRealtime": true,
               "canceled": false,
               "platform": "O"
             },
@@ -916,9 +814,9 @@
               "direction": "Edsgatan via Norra Kroppkärr",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-25T21:35:00+01:00",
-              "realtime": "2026-12-25T21:35:00+01:00",
+              "realtime": "2026-12-25T21:35:04+01:00",
               "delayMinutes": 0,
-              "isRealtime": false,
+              "isRealtime": true,
               "canceled": false,
               "platform": "O"
             },
@@ -928,8 +826,8 @@
               "direction": "Gräsdalen via Gruvlyckan",
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-25T21:43:00+01:00",
-              "realtime": "2026-12-25T21:42:24+01:00",
-              "delayMinutes": -1,
+              "realtime": "2026-12-25T21:42:43+01:00",
+              "delayMinutes": 0,
               "isRealtime": true,
               "canceled": false,
               "platform": "M"
@@ -966,7 +864,7 @@
               "scheduled": "2026-12-25T21:44:00+01:00",
               "realtime": "2026-12-25T21:44:00+01:00",
               "delayMinutes": 0,
-              "isRealtime": false,
+              "isRealtime": true,
               "canceled": false,
               "platform": "O"
             },
@@ -1089,6 +987,78 @@
               "isRealtime": false,
               "canceled": false,
               "platform": "O"
+            },
+            {
+              "mode": "bus",
+              "line": "S",
+              "direction": "Jakobsberg via Sjukhuset",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:12:01+01:00",
+              "realtime": "2026-12-25T22:12:01+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "M"
+            },
+            {
+              "mode": "bus",
+              "line": "S",
+              "direction": "Välsviken handelsområde via Centrum",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:13:53+01:00",
+              "realtime": "2026-12-25T22:13:53+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "O"
+            },
+            {
+              "mode": "bus",
+              "line": "4",
+              "direction": "Gruvlyckan, Oskarslund",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:23:00+01:00",
+              "realtime": "2026-12-25T22:23:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "M"
+            },
+            {
+              "mode": "bus",
+              "line": "1",
+              "direction": "Campus via Universitetet",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:24:00+01:00",
+              "realtime": "2026-12-25T22:24:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "O"
+            },
+            {
+              "mode": "bus",
+              "line": "7",
+              "direction": "Stora Torget via Busstationen via via Busstationen",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:24:00+01:00",
+              "realtime": "2026-12-25T22:24:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "O"
+            },
+            {
+              "mode": "bus",
+              "line": "3",
+              "direction": "Norra Kroppkärr via Rud",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-25T22:24:00+01:00",
+              "realtime": "2026-12-25T22:24:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "O"
             }
           ]
         }
@@ -1171,7 +1141,7 @@
           "name": "Forshaga centrum",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T21:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1212,7 +1182,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             }
           ]
         }
@@ -1371,7 +1342,7 @@
           "name": "Storfors",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T23:10+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1412,7 +1383,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1424,7 +1396,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             }
           ]
         }
@@ -1438,7 +1411,7 @@
           "name": "Filipstad busstation",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T21:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1479,7 +1452,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "D"
+              "platform": "D",
+              "stale": true
             }
           ]
         }
@@ -1536,7 +1510,7 @@
           "name": "Munkfors busstation",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T21:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1564,7 +1538,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             }
           ]
         }
@@ -1620,9 +1595,9 @@
           "id": "740000283",
           "name": "Ed station",
           "alerts": [],
-          "lookupTime": "2026-12-25T20:40+01:00",
+          "lookupTime": "2026-12-25T21:26+01:00",
           "retained": false,
-          "nextSearchAfter": "2026-12-25T21:25+01:00",
+          "nextSearchAfter": "2026-12-25T22:11+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
@@ -1650,6 +1625,18 @@
               "canceled": false,
               "platform": "A",
               "stale": true
+            },
+            {
+              "mode": "train",
+              "line": "920",
+              "direction": "Göteborg C",
+              "operator": "Vy Tåg AB",
+              "scheduled": "2026-12-26T10:25:00+01:00",
+              "realtime": "2026-12-26T10:25:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "1"
             }
           ]
         }
@@ -1663,23 +1650,11 @@
           "name": "Färgelanda centrum",
           "alerts": [],
           "lookupTime": "2026-12-25T21:10+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2026-12-25T21:55+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
-            {
-              "mode": "bus",
-              "line": "730",
-              "direction": "Uddevalla",
-              "operator": "Västtrafik",
-              "scheduled": "2026-12-25T21:20:00+01:00",
-              "realtime": "2026-12-25T21:20:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "B"
-            },
             {
               "mode": "bus",
               "line": "730",
@@ -1690,7 +1665,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A"
+              "platform": "A",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1702,7 +1678,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             }
           ]
         }
