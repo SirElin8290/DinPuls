@@ -1,10 +1,10 @@
 # DinPuls nattkontroll
 
-Kontrollerad: 2026-12-25T04:40:16+00:00
+Kontrollerad: 2026-12-26T04:43:14+00:00
 
 ## Resultat
 
-{'reachable': 1673, 'changed': 1043, 'unverified': 417, 'broken': 37, 'total': 3170, 'contentWarnings': 33}
+{'reachable': 1677, 'changed': 1070, 'unverified': 315, 'broken': 37, 'total': 3099, 'contentWarnings': 19}
 
 ## Källor som behöver granskas
 
@@ -29,19 +29,17 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Åmål – Örnäsområdet | changed | https://amal.se/uppleva-och-gora/idrott-friluftsliv-och-lek/badplatser |
 | Åmål – Åmåls simhall | changed | https://amal.se/uppleva-och-gora/idrott-friluftsliv-och-lek/simhall |
 | Åmål – Åmåls bibliotek | changed | https://amal.se/uppleva-och-gora/kultur/biblioteket |
-| Åmål – Åmåls Fotoklubb | unverified | https://amalsfotoklubb.se/ |
+| Åmål – Åmåls Fotoklubb | changed | https://amalsfotoklubb.se/ |
 | Åmål – Åmåls Innebandyklubb | changed | https://amalsibk.com/ |
-| Åmål – Åmåls Motorklubb | unverified | https://amalsmotorklubb.se/ |
+| Åmål – Åmåls Motorklubb | changed | https://amalsmotorklubb.se/ |
 | AP News | unverified | https://apnews.com/world-news |
 | Arbetsförmedlingen | changed | https://arbetsformedlingen.se/ |
 | Årjäng; Årjäng – Afriminte; Årjäng – Anhörigförening i Årjängs kommun; Årjäng – Astma- och Allergiföreningen Årjäng m.fl.; Årjäng – BRIS Region Mitt; Årjäng – Barlingshults Viltvårdsområde; Årjäng – Betaniaförsamlingen Årjäng; Årjäng – Björnviks Viltvårdsområde; Årjäng – Blomsjöbygdens Viltvårdsområde; Årjäng – Blomskogs Byalag; Årjäng – Blomskogs Bygdegårdsförening; Årjäng – Blomskogs Fiskevårdsområde; Årjäng – Blomskogs Folkets Husförening; Årjäng – Blomskogs Idrottsförening; Årjäng – Blomskogs Sockenråd; Årjäng – Blomskogs Västra Viltvårdsområde; Årjäng – Bockleruds Viltvårdsområde; Årjäng – Bovikens Sportklubb; Årjäng – Box Team Nordmarken; Årjäng – Brottsofferjouren Värmland – Årjäng; Årjäng – Bufff Värmland; Årjäng – Bäckens Viltvårdsområde; Årjäng – Bäckevarvs Älgjaktsförening; Årjäng – Civilförsvarsförbundet V:a Värmland; Årjäng – Clarorna; Årjäng – Equmenia Holmedal-Blomskog; Årjäng – Equmenia Sillerud; Årjäng – Equmenia Töcksfors; Årjäng – Equmenia Västra Fågelvik; Årjäng – Equmenia Årjäng; Årjäng – Equmenia Östervallskog; Årjäng – Filadelfiaförsamlingen Töcksfors; Årjäng – Finnskogarnas Sportklubb; Årjäng – Flötane Byalag; Årjäng – Foxen Fiskevårdsområde; Årjäng – Friluftsfrämjandet Årjäng; Årjäng – Friskvården Värmland; Årjäng – Funktionsrätt Årjäng; Årjäng – Föreningen Töcksmarksveckan; Årjäng – Företagarna Årjäng; Årjäng – Gustavsfors Idrottsförening; Årjäng – Harnäs Viltvårdsområde; Årjäng – Hembygd och Fornminnesföreningen Nordmarksstugan; Årjäng – Holmedals Byalag; Årjäng – Holmedals Bygdegårdsförening; Årjäng – Holmedals Kyrkliga Arbetskrets; Årjäng – Holmedals Veteranbilsklubb; Årjäng – Holmedals kyrkokör; Årjäng – Holmedalsjöns Fiskvårdsområde; Årjäng – Holy Inspiration Sång & Musikförening; Årjäng – Hyresgästföreningen Årjäng; Årjäng – Hålteby-Rinnens Fiskevårdsområde; Årjäng – Håns Byalag; Årjäng – Högelians Skolhusförening; Årjäng – Hörselskadades Förening Arvika, Eda och Årjäng; Årjäng – ILCO Värmland; Årjäng – IOGT-NTO Silbodal Lf 311; Årjäng – Idé & Hantverk i Sillerud; Årjäng – Ivarsbyns Jaktskytteklubb; Årjäng – Järnsjöns Fiskevårdsområde; Årjäng – Kamratföreningen Fort 118; Årjäng – Karlanda Bygdegårdsförening; Årjäng – Karlanda Idrottsförening; Årjäng – Karlanda Jaktskytteklubb; Årjäng – Karlanda LRF-avdelning; Årjäng – Karlanda Ungdomsförening; Årjäng – Karlandamons Viltvårdsområde; Årjäng – Konstföreningen Årjäng; Årjäng – Lennartsfors Byalag; Årjäng – Lennartsfors Bygdegårdsförening; Årjäng – Lennartsfors Hembygdsförening; Årjäng – Lennartsfors Idrottsförening; Årjäng – Lennartsfors Kulturgrupp; Årjäng – Lennartsfors Viltvårdsområde; Årjäng – Liane Hembygdsgård; Årjäng – Liane Viltvårdsområde; Årjäng – Lians Byalag; Årjäng – Lions Club Årjäng; Årjäng – Lysås Byalag; Årjäng – Majblomman Årjäng; Årjäng – Mosseruds Ryttarförening; Årjäng – Mörtnäs Hembygdsgård; Årjäng – Naturskyddsföreningen Årjäng; Årjäng – Norane Byalag; Årjäng – Nordmarkens Jakt & Sportskytteklubb; Årjäng – Nordmarkens Kammarorkester; Årjäng – Nordmarkens Pastorat; Årjäng – Nordmarkens Skolas Idrottsförening; Årjäng – Nordmarkens boxningsklubb; Årjäng – Norra Lelång Fiskevårdsområde; Årjäng – PRO Karlanda; Årjäng – PRO Lennartsfors; Årjäng – PRO Sillerud; Årjäng – PRO Töcksfors; Årjäng – RPG Årjäng; Årjäng – RSMH Årjäng; Årjäng – Reumatikerföreningen Årjäng; Årjäng – Rinnens Viltvårdsområde; Årjäng – Risvikens Viltvårdsområde; Årjäng – Rädda Barnen Årjäng; Årjäng – Ränken Bouleförening; Årjäng – SKPF Årjäng; Årjäng – SPF Seniorerna Töcksfors; Årjäng – Sannhems Hembygds och Kulturförening; Årjäng – Silbodals kyrkokör; Årjäng – Sillebottens Byalag; Årjäng – Silleruds Byalag; Årjäng – Silleruds Framtidsgrupp; Årjäng – Silleruds Föreningsgård Tjolitta; Årjäng – Silleruds Idrottsförening; Årjäng – Silleruds Kulturförening; Årjäng – Silleruds LRF-avdelning; Årjäng – Silleruds Ungdomsförening; Årjäng – Silleruds kyrkliga syförening; Årjäng – Silleruds kyrkokör; Årjäng – Sjögårdarnas Viltvårdsområde; Årjäng – Skogens Viltvårdsområde; Årjäng – Skogstjärnens Fiskevårdsområde; Årjäng – Snarkil Tollersruds Byalag; Årjäng – Stallarbyns Viltvårdsområde; Årjäng – Stora Börs Fiskevårdsområde; Årjäng – Struven/Stora Le Fiskevårdsområde; Årjäng – Struvsjöns Byalag; Årjäng – Ström Långelanda Viltvårdsområde; Årjäng – Svensbyns Föräldraförening; Årjäng – Sång- o Musikföreningen Urbandet; Årjäng – Trankils Byalag; Årjäng – Trankils Bygdegårdsförening; Årjäng – Trankils Folkets Husförening; Årjäng – Trankils Hembygdsförening; Årjäng – Träffpunkt 2000; Årjäng – Töck-Hurr Fiskevårdsområde; Årjäng – Töcksfors 4H-klubb; Årjäng – Töcksfors Brukshundklubb; Årjäng – Töcksfors Byalag; Årjäng – Töcksfors Bygdegårdsförening; Årjäng – Töcksfors Båtklubb; Årjäng – Töcksfors Folkets Husförening; Årjäng – Töcksfors Fritidsgård; Årjäng – Töcksfors Hembygdsförening; Årjäng – Töcksfors Karateklubb; Årjäng – Töcksfors Kulturförening; Årjäng – Töcksfors Ungdomsförening; Årjäng – Töcksmarks Hembygdsförening; Årjäng – Töcksmarks Missionsförsamling; Årjäng – Töcksmarks kyrkokör; Årjäng – Ulvestads Viltvårdsområde; Årjäng – V:a Karlanda Fiskevårdsområde; Årjäng – Vännacka Byalag; Årjäng – Värmlands Orienteringsförbund; Årjäng – Västra Fågelviks Byalag; Årjäng – Västra Fågelviks Bygdegårdsförening; Årjäng – Västra Fågelviks Hbf Vår Gård; Årjäng – Västra Fågelviks Kyrkliga Syförening; Årjäng – Västra Fågelviks Missionsförsamling; Årjäng – Västra Fågelviks Skytteförening; Årjäng – Västra Fågelviks Viltvårdsområde; Årjäng – Västra Fågelviks idrottsförenings badhusförening u.p.a; Årjäng – Västra Silens Fiskevårdsområde; Årjäng – Våxlanda Viltvårdsområde; Årjäng – Yttre Blomskogs Viltvårdsområde; Årjäng – Årjängs 4H-klubb; Årjäng – Årjängs Atletklubb; Årjäng – Årjängs Biodlarförening; Årjäng – Årjängs Bridgeklubb; Årjäng – Årjängs Centerkrets; Årjäng – Årjängs Centrumförening; Årjäng – Årjängs Dartklubb; Årjäng – Årjängs Diabetesförening; Årjäng – Årjängs Dragspelsklubb; Årjäng – Årjängs Filatelistklubb; Årjäng – Årjängs Finska Förening; Årjäng – Årjängs Folkets Husförening; Årjäng – Årjängs Fotoklubb; Årjäng – Årjängs Företagarförening; Årjäng – Årjängs Försvarsutbildningsförening; Årjäng – Årjängs Hemslöjdsförening; Årjäng – Årjängs HjärtLung; Årjäng – Årjängs Hundungdom; Årjäng – Årjängs Internationella Förening; Årjäng – Årjängs Koloniträdgårdsförening; Årjäng – Årjängs Konstförening; Årjäng – Årjängs Konsthantverksförening; Årjäng – Årjängs Kristdemokratiska förening; Årjäng – Årjängs Kulturförening; Årjäng – Årjängs Kvinnojour; Årjäng – Årjängs Kyrkliga Arbetskrets; Årjäng – Årjängs Körsällskap; Årjäng – Årjängs LRF-avdelning; Årjäng – Årjängs Liberalförening; Årjäng – Årjängs MC-klubb; Årjäng – Årjängs Miljöpartiavdelning; Årjäng – Årjängs Missionsförsamling; Årjäng – Årjängs Modellflygklubb; Årjäng – Årjängs Moderatförening; Årjäng – Årjängs Motorhistoriska Förening; Årjäng – Årjängs Musikförening; Årjäng – Årjängs Musikkår; Årjäng – Årjängs Natur- och Kulturförening; Årjäng – Årjängs Nykterhetsförening; Årjäng – Årjängs Padelklubb; Årjäng – Årjängs Parasportförening; Årjäng – Årjängs Publikförening; Årjäng – Årjängs Samlarförening; Årjäng – Årjängs Schackklubb; Årjäng – Årjängs Sjöräddningsförening; Årjäng – Årjängs Skolidrottsförening; Årjäng – Årjängs Släktforskarförening; Årjäng – Årjängs Socialdemokratiska Förening; Årjäng – Årjängs Somaliska Förening; Årjäng – Årjängs Spelmanslag; Årjäng – Årjängs Sverigedemokratiska förening; Årjäng – Årjängs Teaterförening; Årjäng – Årjängs Trädgårdsförening; Årjäng – Årjängs Ungdomsförening; Årjäng – Årjängs Veteranfordonsklubb; Årjäng – Årjängs Villaägareförening; Årjäng – Årjängs Vänsterpartiförening; Årjäng – Årjängs Vävförening; Årjäng – Årjängs kulturskolas elevförening; Årjäng – Årjängs pastorat kyrkokör; Årjäng – Årjängs sändaramatörer; Årjäng – Årjängsbygdens Rödakorskrets; Årjäng – Åsebyfors Viltvårdsområde; Årjäng – Örje IL Friidrott; Årjäng – Östervallskogs Badhusförening; Årjäng – Östervallskogs Byalag; Årjäng – Östervallskogs Bygdegårdsförening; Årjäng – Östervallskogs Fiskevårdsområde; Årjäng – Östervallskogs Hembygdsförening; Årjäng – Östervallskogs Jaktskytteklubb; Årjäng – Östervallskogs Mellersta VVO; Årjäng – Östervallskogs Sockenråd; Årjäng – Östervallskogs kyrkokör; Årjäng – Östomsjöns Jaktskytteklubb; Årjäng – Östomsjöns Viltvårdsområde; Årjäng – Östra Silens Fiskevårdsområde | broken | https://arjang.interbookfri.se/AssociationRegister |
 | Årjäng – Årjängs Rotaryklubb | unverified | https://arjang.rotary2335.se/en/agenda/show/176985 |
 | Årjäng – Årjängs Brukshundsklubb | changed | https://arjangsbrukshund.wordpress.com/ |
-| Karlstad – Värmlands Arkeologiska Förening | unverified | https://arstuga.se/vas/ |
 | Arvika; Arvika – ABF Värmland Arbetarnas Bildningsförbund ABF Värmland; Arvika – Amnesty International, Grupp 260; Arvika – Arvika Bandyförening; Arvika – Arvika Bridgesällskap; Arvika – Arvika Cykelklubb; Arvika – Arvika Fordonsmuseum, Ideella föreningen Arvika Fordonsmuseum; Arvika – Arvika Löparklubb; Arvika – Arvika M O Filatelistklubb; Arvika – Arvika MotorClub; Arvika – Arvika Motorklubb; Arvika – Arvika Squaredancers; Arvika – Arvika Svenska Freds; Arvika – Arvika Vattenskidklubb; Arvika – Arvika Västras kyrkliga arbetskrets; Arvika – Arvika West Bowlingklubb; Arvika – Arvikasmedjans Ideella Personalförening; Arvika – BOMM; Arvika – Bortans bygdegård; Arvika – Brunsberg-Strands Byalag – Ideell Förening; Arvika – Brunskogs 1:maj Blommekommitté; Arvika – Brunskogs Husmodersförening; Arvika – Brunskogs Rödakorskrets; Arvika – Bumerang; Arvika – Bunkerns Musikförening; Arvika – By- och Borgvikälvens Vattenråd; Arvika – Bygdespel i Glava; Arvika – Bäverbäckens Jaktvårdsklubb; Arvika – DHR, Delaktigh, handlingskr, rörelsefrih - Arvika-; Arvika – Den ideella föreningen Arvika Rotaryklubb; Arvika – Dotteviks Koloniträdgårdsförening; Arvika – Dragkampen; Arvika – Edane Båtklubb; Arvika – Edane Skytteförening; Arvika – Equmenia Arvika - SMU; Arvika – FPS i Arvika-Eda-Årjäng; Arvika – Fjöle Badhusförening; Arvika – Fjöle Byalag; Arvika – Flagornas FVOF; Arvika – Funktionsrätt Arvika; Arvika – Fål äggens Viltvårdsområdesförening; Arvika – Föreningen Arvika Lucia; Arvika – Föreningen Bogserbåten Borgvik; Arvika – Föreningen Gamla Aisare; Arvika – Föreningen Jössekniven; Arvika – Föreningen Norden; Arvika – Gamla Dotteviks Villaförening; Arvika – Glava Grannsamverkan; Arvika – Glava Kyrkliga Syförening; Arvika – Glava gymnastikförening; Arvika – Glava-Älgå Pensionärsförening; Arvika – Grobian Records; Arvika – Hillringsbergs Idrottsförening; Arvika – Hästhöjdens Jaktklubb; Arvika – Högboda Bridgeklubb; Arvika – Hörselskadades Förening Arvika Eda och Årjäng; Arvika – Ideella Föreningen Hjälp Sri Lanka; Arvika – Ideella Föreningen Moose River Cruisers; Arvika – JUF Värmland; Arvika – Jössefors Folkets Husförening U.P.A; Arvika – KFUM Jösse Klättersällskap; Arvika – Kampuddens Ideella Kulturförening; Arvika – Klevene Viltvårdsområdesförening; Arvika – Klässbols Pensionärsförening; Arvika – Klässbolsbygdens Utvecklingsgrupp Ideell Förening; Arvika – Krukmakeriets Vänner; Arvika – Kyrkliga Arbetskretsen; Arvika – Ladies Circle LC 39 Arvika; Arvika – Lenungshammars Bygdegårdsförening; Arvika – MCV Arvika; Arvika – Mangens Älgjaktsområde; Arvika – Mangskogs Folketshusförening; Arvika – Mangskogs Hembygdsförening; Arvika – Mangskogs Jaktskytteklubb; Arvika – Mangskogs Sportklubb; Arvika – Mangskogsälvarnas Fiskevårdsområdesförening; Arvika – Manskören IRIS; Arvika – Medborgarskolan Mitt; Arvika – Movendi Arvika; Arvika – Musica Eterna; Arvika – Musikföreningen Blå Huset; Arvika – Musiksskolans Körförening Gladiolus; Arvika – Musikteaterföreningen VOLT; Arvika – Mârtens-Alliansen Gunnarskog; Arvika – NBV Väst; Arvika – Naturfotograferna Arvika; Arvika – Naturskyddsföreningen i Arvikabygden; Arvika – Neuroförbundet Arvika V:a Värmland; Arvika – Nysockensjöns FVOF; Arvika – Näbbol/Ruds Byalag; Arvika – Odlingpaletten Västra Vik; Arvika – PRO Mangskog; Arvika – Pensionärsbowlarna i Arvika; Arvika – RF-SISU Värmland; Arvika – RPG i Arvika Riksf Pensionärsgemenskap; Arvika – RSMH; Arvika – Rackens FVOF; Arvika – Rackstads Ideella Kvarnförening; Arvika – Rotonda Dogs; Arvika – Round Table 87 Arvika; Arvika – Rädda Barnens Lokalförening; Arvika – Ränkesed-Rådane Byalag; Arvika – SKPF avd 56, Sv Kommunalpensionärers förbund; Arvika – SPARV - Spel i Arvika; Arvika – SRF Arvika -Eda Lokalförening; Arvika – Saknade Barn; Arvika – Sandvikens Byalag; Arvika – Sawa-Syriska kulturförening; Arvika – Semnebyns Bygdegårdsförening; Arvika – Sensus Studieförbund; Arvika – Sken Kultur; Arvika – Skidklubben Skogarna; Arvika – Skålö bys jaktvårdsförening u.p.a; Arvika – Slobyn Fjälls Byalag; Arvika – Solbergagymnasiets Studentkommitté; Arvika – Solor-Värmland Finnkulturförening; Arvika – Somaliska Föreningen i Arvika; Arvika – Stavnäs Hembygdsförening; Arvika – Stavnäs Visklubb; Arvika – Stavnäs aktiva grannsamverkan; Arvika – Stavnäs hästsko klubb; Arvika – Studiefrämjandet Arvika; Arvika – Studieförbundet Bilda Svealand; Arvika – Studieförbundet Vuxenskolan; Arvika – Ställwerket; Arvika – Stömne Alpina Klubb; Arvika – Stömne Fritids- och Bygdegårdsförening; Arvika – Svenska Konik Polski Föreningen; Arvika – Sälbodabygdens Bygdegårdsförening; Arvika – Sällskapet Länkarna Arvika; Arvika – Sällskapet Wermlänningarne; Arvika – Sångkören Vårat Gäng; Arvika – TAAK Treskogs All Aktivitets Klubb; Arvika – Tallåskyrkans församling i Brunskog; Arvika – Tasebo Byalag; Arvika – Taseruds Elevkår; Arvika – Team Westom MC; Arvika – Teaterkom; Arvika – Thingshusets Kulturförening; Arvika – Tobyns Älgjaktsområde; Arvika – Tollesruds skytteförening; Arvika – Totalteatern; Arvika – Treskog-Lövnäs Jaktområde; Arvika – Trygghetsboende i Arvika; Arvika – UNF Glava; Arvika – Ullens Bygdeförening; Arvika – V Hungviks Bad- och Bastuförening; Arvika – Villaägarna i Västra Värmland; Arvika – Vägfararnas Motorklubb; Arvika – Värmland-Dals Beagleklubb; Arvika – Värmlands Arkeologiska Förening; Arvika – Värmlands Kaninhopparförening; Arvika – Värmlands Spelmansförbund; Arvika – Värmlands Vattenkraftförening; Arvika – Västra Sunds Hembygdsgille; Arvika – Västra Treens Jaktvårdsklubb; Arvika – Västra Värmlands Amatörgeologer, VVAG; Arvika – Västra Värmlands Diabetesförening; Arvika – Västra Värmlands Djurskyddsförening; Arvika – Västra Värmlands Fornminnesförening; Arvika – Älgsjöns FVOF; Arvika – Älgå Hembygdsförening; Arvika – Äppeldalen i Östra Rud; Arvika – Årbotten-Byns Bygdegårdsförening; Arvika – Ås-Säljevålmosseruds Älgjaktsområde (ÄJO); Arvika – Åstenäs Lokalförening; Arvika – Östra Hungviks Vägförening | broken | https://arvika.ibgo.se/AssociationRegister |
 | Arvika – Arvika Golfklubb | changed | https://arvikagk.com/ |
 | Arvika – Arvika Lunch | unverified | https://arvikalunch.se/ |
-| Arvika – Arvikamârten; Arvika – Arvikamârten 2026 | unverified | https://arvikamarknad.se/ |
 | Arvika – Arvika Jazz Club; Arvika – Arvika Konsertförening; Arvika – Arvika Stadsmusikkår; Arvika – Arvika Suzukiförening; Arvika – Musikföreningen Blå Huset; Arvika – Stavnäs Visklubb | changed | https://arvikamusik.se/foreningar/ |
 | Arvika – Arvika Rehab AB | changed | https://arvikarehab.se/ |
 | Arvika – Arvika Ridklubb | changed | https://arvikaridklubb.com/ |
@@ -50,19 +48,17 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hagfors – AsCy Rör & Industri AB | changed | https://ascy.se/ |
 | Kristinehamn – Bäckhammars bygderåd med omnejd | unverified | https://backhammarsbygden.com/ |
 | Bengtsfors – Bengtsfors Pistolskytteklubb | unverified | https://bengtsforspsk.com/ |
-| Åmål – Berga Bistro | unverified | https://bergabistro.se/dagenslunch |
 | Mellerud – Dalslands Ornitologiska Förening | changed | https://birdlife.se/serie/fagelvaren-runt-mellerud-dalslands-ornitologiska-forening/ |
 | Kristinehamn – Björneborgs hembygdsförening | unverified | https://bjorneborgshembygdsforening.se/ |
 | Bengtsfors – Björneruds Byalag | changed | https://bjornerudsbyalag.webber.se/ |
 | Kristinehamn – Björneborgs Jaktskytteklubb | unverified | https://bjsk.se/ |
 | Karlstad – BK Orion | unverified | https://bkorion.se/ |
 | Säffle – BK Tegnér | changed | https://bktegner.wordpress.com/ |
-| Åmål – Åmål's Blues Fest | unverified | https://bluesfest.net/ |
 | Färgelanda – Dals Dansklubb Färgelanda; Färgelanda – Ellenö Idrottsklubb; Färgelanda – Färgelanda Jaktvårdskrets; Färgelanda – Färgelanda Lions Club; Färgelanda – Färgelanda Parasportförening; Färgelanda – Färgelanda Spinningklubb; Färgelanda – Ödeborgs IF | unverified | https://bokning.fargelanda.se/forening/ |
 | Färgelanda – Högsäters GF Fotboll | unverified | https://bokning.fargelanda.se/forening/visa.aspx?id=HGF |
 | Bolagsverket | changed | https://bolagsverket.se/ |
 | Eda Bostads AB | changed | https://bostadsbolaget.eda.se/ledigt/lagenhet |
-| Kristinehamn – Bro kammarkör | unverified | https://brokammarkor.se/ |
+| Kristinehamn – Bro kammarkör | changed | https://brokammarkor.se/ |
 | Kristinehamn – SeniorNet Bro | changed | https://brokristinehamn.seniornet.se/ |
 | Bengtsfors – Bengtsfors Brukshundklubb | changed | https://brukshundklubben.se/ |
 | Karlstad – Karlstad Brukshundklubb | changed | https://brukshundklubben.se/karlstad-brukshundklubb/ |
@@ -104,7 +100,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Grums; Grums – Borgviks Bygdegårdsförening; Grums – Borgviks FVOF; Grums – Borgviks Folkets Husförening; Grums – Borgviks Kulturförening; Grums – Borgviks LRF-avdelning; Grums – Borgviks Ungdomsförening; Grums – Borgviks kyrkokör; Grums – Brottsofferjouren Värmland – Grums; Grums – Equmenia Grums; Grums – Equmenia Värmskog; Grums – Företagarna Grums; Grums – Grums 4H-klubb; Grums – Grums Anhörigförening; Grums – Grums Biodlarförening; Grums – Grums Bridgeklubb; Grums – Grums Byalag; Grums – Grums Bygdegårdsförening; Grums – Grums Civilförsvarsförening; Grums – Grums Dartklubb; Grums – Grums Demensförening; Grums – Grums Diabetesförening; Grums – Grums Dragspelsklubb; Grums – Grums FUB; Grums – Grums FVOF; Grums – Grums Filmstudio; Grums – Grums Finska Förening; Grums – Grums Folkets Parkförening; Grums – Grums Friluftsfrämjande; Grums – Grums Företagarförening; Grums – Grums Försvarsutbildningsförening; Grums – Grums Hundungdom; Grums – Grums Hörselskadades Förening; Grums – Grums Internationella Förening; Grums – Grums Islamiska Kulturförening; Grums – Grums Islandshästförening; Grums – Grums Jaktvårdskrets; Grums – Grums Koloniträdgårdsförening; Grums – Grums Kvinnojour; Grums – Grums Körsällskap; Grums – Grums LRF-avdelning; Grums – Grums Missionsförsamling; Grums – Grums Motorhistoriska Förening; Grums – Grums Musikförening; Grums – Grums Nykterhetsförening; Grums – Grums Pingstförsamling; Grums – Grums Radioamatörklubb; Grums – Grums Reumatikerförening; Grums – Grums Rotaryklubb; Grums – Grums Röda Korskrets; Grums – Grums Schackklubb; Grums – Grums Scoutkår; Grums – Grums Somaliska Förening; Grums – Grums Spelförening; Grums – Grums Teaterförening; Grums – Grums Trädgårdsförening; Grums – Grums Ungdomsförening; Grums – Grums Veteranfordonsklubb; Grums – Grums Villaägareförening; Grums – Grums församling kyrkokör; Grums – IOGT-NTO Grums; Grums – Liljedals Byalag; Grums – Liljedals FVOF; Grums – Liljedals Folkets Husförening; Grums – Lions Club Grums; Grums – Majblomman Grums; Grums – PRO Grums; Grums – PRO Värmskog; Grums – RPG Grums; Grums – RSMH Grums; Grums – Rädda Barnen Grums; Grums – SKPF Grums; Grums – SPF Seniorerna Värmskog; Grums – Segmons Bygdegårdsförening; Grums – Segmons FVOF; Grums – Segmons Kulturförening; Grums – Segmons Ungdomsförening; Grums – Slottsbrons Byalag; Grums – Slottsbrons Bygdegårdsförening; Grums – Slottsbrons FVOF; Grums – Slottsbrons Folkets Husförening; Grums – Slottsbrons Kulturförening; Grums – Slottsbrons Ungdomsförening; Grums – Värmskogs 4H-klubb; Grums – Värmskogs Byalag; Grums – Värmskogs FVOF; Grums – Värmskogs Folkets Husförening; Grums – Värmskogs Kulturförening; Grums – Värmskogs LRF-avdelning; Grums – Värmskogs Trädgårdsförening; Grums – Värmskogs Ungdomsförening; Grums – Värmskogs kyrkokör | unverified | https://business.updatesystem.se/ifgrums/search-char |
 | Arvika – Bogens bygdegård | changed | https://bygdegardarna.se/bogen/ |
 | Arvika – Högvalta Bygdeförening | changed | https://bygdegardarna.se/hogvalta/ |
-| Arvika – Ullens Bygdeförening | unverified | https://bygdegarden.se/ |
 | Åmål – Lill-Snörts Måleri AB | unverified | https://bygg.se/lill-snorts-maleri-ab/ |
 | Eda – Vittensten Bygg AB | unverified | https://bygg.se/vittensten-bygg-ab/ |
 | Kristinehamn – Föreningen för byggnadskultur | changed | https://byggnadskultur0550.wordpress.com/ |
@@ -114,13 +109,9 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Kristinehamn – Christinehamns Häst- och Ponnyklubb | unverified | https://chpk.se/ |
 | Kristinehamn – Christinehamns Idrottshistoriska Sällskap | changed | https://christinehamn.weebly.com/ |
 | Kristinehamn – Christinehamns Segelsällskap | changed | https://crss.nu/ |
-| Mellerud – Släktforskare på Dahl | unverified | https://dahlrot.se/ |
-| Bengtsfors – Dalslands Skrivarförening; Mellerud – Dalslands Skrivarförening – Mellerudsgruppen | unverified | https://dalslandsskrivarforening.se/ |
+| Mellerud – Släktforskare på Dahl | changed | https://dahlrot.se/ |
 | Forshaga – Dejefors Musikkår | unverified | https://dejeforsmusikkar.com/ |
-| Åmål – DiLu Byggtjänst AB | unverified | https://dilubygg.se/ |
 | Arvika – Arvika Elinstallationer; Arvika – Din Takläggare i Värmland-Dalsland AB | changed | https://dintaklaggare.se/ |
-| Bengtsfors – Dalslands Konstförening; Mellerud – Dalslands Konstförening | unverified | https://dkf.se/dalslands-konstforening/ |
-| Bengtsfors – Dalslands Konstnärsförbund; Mellerud – Dalslands Konstnärsförbund | unverified | https://dkf.se/dalslands-konstnarsforbund/ |
 | Dals-Ed – Doktorbjörn – Ed | changed | https://doktorbjorn.se/ |
 | Säffle – Drifandi Islandshästförening; Åmål – Drifandi Islandshästförening | changed | https://drifandi.se/ |
 | Eda; Eda – Adolfsfors Byalag; Eda – Bysjöns FVOF; Eda – Charlottenbergs Badmintonklubb; Eda – Charlottenbergs Pistolskytteklubb; Eda – Charlottenbergs Scoutkår; Eda – Charlottenbergs Tennisklubb; Eda – Charlottenbergs byalag; Eda – Charlottenbergs ideella förening; Eda – Dans Solliden Koppom; Eda – Eda 4H-klubb; Eda – Eda Biodlarförening; Eda – Eda Bouleklubb; Eda – Eda Bridgeklubb; Eda – Eda Brukshundklubb; Eda – Eda Dartklubb; Eda – Eda Finska Förening; Eda – Eda Företagarförening; Eda – Eda Hembygdsråd; Eda – Eda Islandshästförening; Eda – Eda Kanotklubb; Eda – Eda Konstförening; Eda – Eda Korpen; Eda – Eda Kulturförening; Eda – Eda LRF-avdelning; Eda – Eda Modellflygklubb; Eda – Eda Motorhistoriska Förening; Eda – Eda Motorklubb; Eda – Eda Musikförening; Eda – Eda Naturskyddsförening; Eda – Eda Parasportförening; Eda – Eda Pensionärsbowling; Eda – Eda Radioamatörklubb; Eda – Eda Schackklubb; Eda – Eda Skans Museiförening; Eda – Eda Somaliska Förening; Eda – Eda Teaterförening; Eda – Eda Trädgårdsförening; Eda – Eda Ungdomsförening; Eda – Eda Vävförening; Eda – Eda jaktvårdskrets; Eda – Eda körkbygds byalag; Eda – Eda sockens hembygdsförening; Eda – Eda-Köla kyrkokör; Eda – Equmenia Koppom; Eda – Equmenia Åmotfors; Eda – Folkets Hus i Charlottenberg u.p.a; Eda – Folketshusföreningen Hammar; Eda – Folketshusföreningen Häljeboda; Eda – Friskvården Eda; Eda – Föreningen Mosstakans samlingslokal; Eda – Föreningen Norden Eda; Eda – Företagarna Eda; Eda – Glaskogens Naturreservatsförening; Eda – HMF Falken; Eda – Hand i Hand; Eda – Helgesjöns FVOF; Eda – Hugns FVOF; Eda – Högsäterbygdens Byalag; Eda – Hörselskadades förening Arvika-Eda-Årjäng; Eda – Järnskogs 4H-klubb; Eda – Järnskogs Allaktivitetsförening; Eda – Järnskogs Bygdegårdsförening; Eda – Järnskogs FVOF; Eda – Järnskogs Framtidsgrupp; Eda – Järnskogs Församlingskrets; Eda – Järnskogs Idrottsförening; Eda – Järnskogs Jaktvårdsförening; Eda – Järnskogs Kulturförening; Eda – Järnskogs LRF-avdelning; Eda – Järnskogs Ryttarförening; Eda – Järnskogs Skytteförening; Eda – Järnskogs Trädgårdsförening; Eda – Järnskogs hembygdsförening; Eda – Koppoms Bouleklubb; Eda – Koppoms Bridgeklubb; Eda – Koppoms Byalag; Eda – Koppoms Folkets Husförening; Eda – Koppoms Hundklubb; Eda – Koppoms Kulturförening; Eda – Koppoms Skytteförening; Eda – Koppoms Trädgårdsförening; Eda – Koppoms Ungdomsförening; Eda – Koppomstraktens FVOF; Eda – Köla Bygdegårdsförening; Eda – Köla Hantverksförening; Eda – Köla Jaktvårdsförening; Eda – Köla LRF-avdelning; Eda – Köla Skytteförening; Eda – Köla-Järnskogs kyrkokör; Eda – Kölaälvens FVOF; Eda – Lamperudsgårdens vänner; Eda – Ljusglimtens Bygdeförening; Eda – Lundsbergs Bygdegårdsförening; Eda – Majblomman Eda; Eda – Neuroförbundet Arvika Västra Värmland; Eda – Nordsjöns FVOF; Eda – PRO Charlottenberg; Eda – PRO Järnskog; Eda – PRO Skillingmark; Eda – PRO Åmotfors; Eda – Reumatikerföreningen Västra Värmland; Eda – Rädda Barnen Eda; Eda – Ränkens Båtklubb; Eda – Ränkens FVOF; Eda – Röda Korset Eda-kretsen; Eda – SPF Seniorerna Järnskog; Eda – SPF Seniorerna Köla-Hög; Eda – SPF Seniorerna Skillingmark; Eda – SRF Arvika-Eda lokalförening; Eda – Skillingmarkens FVOF; Eda – Skillingmarks Byalag; Eda – Skillingmarks Bygdegårdsförening; Eda – Skillingmarks Idrottsförening; Eda – Skillingmarks Jaktvårdsförening; Eda – Skillingmarks Kulturförening; Eda – Skillingmarks LRF-avdelning; Eda – Skillingmarks Skyttegille; Eda – Skillingmarks Trädgårdsförening; Eda – Skillingmarks Ungdomsförening; Eda – Skillingmarks kyrkokör; Eda – Skällarbyns bygdeförening; Eda – Strokeföreningen i Västra Värmland; Eda – Vadjungens FVOF; Eda – Veteranfordonsklubben Eda; Eda – Vrångsälvens FVOF; Eda – Värmlands Norska Förening; Eda – Västra Värmlands Biodlarförening; Eda – Västra Värmlands Civilförsvarsförening; Eda – Västra Värmlands Diabetesförening; Eda – Västra Värmlands Fotoklubb; Eda – Västra Värmlands Kennelklubb; Eda – Västra Värmlands Parasportförening; Eda – Västra Värmlands Släktforskarförening; Eda – Åmotfors Brukshundklubb; Eda – Åmotfors Byalag; Eda – Åmotfors Orienteringsklubb; Eda – Åmotfors Skytteförening; Eda – Åmotfors kyrkokör | broken | https://eda.ibgo.se/AssociationRegister |
@@ -145,7 +136,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Färgelanda – Kroppefjäll | changed | https://fargelanda.se/bygga-bo-och-miljo/ |
 | Färgelanda; Färgelanda – Slamtömning; Färgelanda – Sortering och grovavfall; Färgelanda – Återvinningsstationer och FNI | changed | https://fargelanda.se/bygga-bo-och-miljo/avfall-och-atervinning/ |
 | Färgelanda; Färgelanda – Sophämtning; Färgelanda – Stigens återvinningscentral | changed | https://fargelanda.se/bygga-bo-och-miljo/avfall-och-atervinning/sophamtning-vid-vintervaglag/ |
-| Färgelanda kommun – bostäder | changed | https://fargelanda.se/bygga-bo-och-miljo/bostader-lokaler-och-tomter/ |
 | Färgelanda; Färgelanda – Vatten och avlopp | changed | https://fargelanda.se/bygga-bo-och-miljo/vatten-och-avlopp/ |
 | Färgelanda | changed | https://fargelanda.se/nyheter/nyhetsarkiv-2026/ |
 | Färgelanda; Färgelanda – Medborgarkontoret i Centrumhuset; Färgelanda – Norra Älvsborgs Räddningstjänstförbund | changed | https://fargelanda.se/omsorg-och-stod/trygg-och-saker/krisberedskap/ |
@@ -183,7 +173,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Munkfors – Gamla bruket | changed | https://gamlabruket.com/ |
 | Karlstad – Grava Skidklubb | changed | https://gravask.se/ |
 | Grums – Grums Båtsällskap | changed | https://grumsbatsallskap.se/ |
-| Grums – Grums Brukshundklubb | unverified | https://grumsbrukshundklubb.se/ |
+| Grums – Grums Brukshundklubb | changed | https://grumsbrukshundklubb.se/ |
 | Grums – Grums Rör AB | changed | https://grumsror.se/ |
 | Mellerud – Håfreströms IF | changed | https://hafrestromsif.se/ |
 | Arvika – Hagapraktiken | changed | https://hagapraktiken.se/ |
@@ -196,13 +186,11 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hammarö; Hammarö – Räddningstjänsten Karlstadsregionen | changed | https://hammaro.se/omsorg-och-stod/trygg-och-saker/kris-och-beredskap |
 | Hammarö – Fritidsbanken Hammarö | changed | https://hammaro.se/uppleva-och-gora/idrott-motion-och-friluftsliv/fritidsbanken-hammaro |
 | Hammarö – Skoghalls bangolf | changed | https://hammaro.se/uppleva-och-gora/visit-hammaro/se-och-gora/skoghalls-bangolf |
-| Hammarö – Karlstads Ornitologiska Förening | unverified | https://hammarofagel.se/ |
 | Hammarö – Hammarö Fotoklubb | changed | https://hammarofotoklubb.se/ |
 | Säffle – Heartbridge Massage Studio | changed | https://heartbridge.webnode.se/ |
 | Kristinehamn – Hela människan Kristinehamn | changed | https://helamanniskan.se/kristinehamn/ |
 | Filipstad – Helmia Bil Filipstad | changed | https://helmia.se/orter/filipstad/ |
 | Sunne – Helmia Sunne | changed | https://helmia.se/orter/sunne/ |
-| Karlstad – Nyeds Hembygdsförening | unverified | https://hembygd.nyed.se/ |
 | Bengtsfors – Laxarby Hembygdsförening | unverified | https://hembygd.se/laxarby |
 | Årjäng – Hörselskadades Förening Arvika, Eda och Årjäng | changed | https://hrf.se/ |
 | Karlstad – Hörselskadades förening i Karlstad | changed | https://hrf.se/karlstad/ |
@@ -214,8 +202,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Kristinehamn – IFK Kristinehamn Huvudstyrelsen | broken | https://ifkkristinehamn.weebly.com/ |
 | Kristinehamn – Kristinehamns Inner Wheel Club | changed | https://innerwheel.se/ |
 | Karlstad – Bröstcancerföreningen Värmland | unverified | https://instagram.com/bcfvarmland |
-| Arvika – Arvika Jaktvårdskrets | changed | https://jagareforbundetvarmland.se/kretsar/arvika-jaktvardskrets |
-| Åmål – JK Elektro AB | unverified | https://jkelektro.se/ |
+| Arvika – Arvika Jaktvårdskrets | unverified | https://jagareforbundetvarmland.se/kretsar/arvika-jaktvardskrets |
 | Storfors – Jordkullen AB | changed | https://jordkullen.se/ |
 | Mellerud – K-Bygg Mellerud | changed | https://k-bygg.se/varuhus/k-bygg-mellerud |
 | Kristinehamn – Kristinehamns Atlet- och Brottarklubb | unverified | https://kabk.se/ |
@@ -265,7 +252,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Kil – Kils MK MC | changed | https://kilsmkmc.nu/ |
 | Kil – Kils OK | changed | https://kilsok.com/ |
 | Karlstad – Karlstads Kappseglingsförening | changed | https://kkfsegling.se/ |
-| Eda – Kölabygdens Kulturverkstad | unverified | https://kolakulturverkstad.se/ |
 | Eda – Koppom Maskin AB | changed | https://koppommaskin.com/ |
 | Karlstad – Karlstad Jaktvårdskrets | changed | https://krets.jagareforbundet.se/karlstadhammaro/ |
 | Kristinehamn – Kristinehamns fotoklubb | changed | https://krifo.nu/ |
@@ -277,7 +263,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – Kronans Fotbollsklubb | unverified | https://kronansfk.se/ |
 | Kronofogden | changed | https://kronofogden.se/ |
 | Åmål – Bergmans Fotvård | unverified | https://kundernas.se/bergmans-fotvard-amal |
-| Grums – Liljedals Hembygdsförening | unverified | https://liljedal.one/ |
 | Bengtsfors – LM Rörtjänst; Åmål – LM Rörtjänst | changed | https://lm-rortjanst.se/ |
 | Arvika – Ludvig & Co Arvika | changed | https://ludvig.se/kontor/arvika/ |
 | Sunne – Ludvig & Co Sunne | changed | https://ludvig.se/kontor/sunne/redovisningsbyra/ |
@@ -327,18 +312,14 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hagfors – Molkers Däck AB | unverified | https://molkersdack.nu/ |
 | Forshaga – Montagetjänst i Forshaga AB | changed | https://montagetjanst.se/ |
 | Karlstad – Karlstads Filmstudio | changed | https://mowie.filmstudio.se/ |
-| Munkfors – Munkfors gymnastikförening | unverified | https://munkforsgf.se/ |
 | Munkfors – Munkfors motorklubb | changed | https://munkforsmc.se/ |
 | Karlstad – NEURO Karlstad | changed | https://neuro.se/forening/foereningar-a-oe/karlstad/ |
-| Fastigheten på Åmåls Gärdsbyn 115 i Åmål har fått ny ägare - Nya Wermlands-Tidningen | unverified | https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGdLTXJiLXFrNDYwbjJPSXR6V19GYW53Q0RQQl9OMlFOWlEtUFpsRmJsUVo4MVBQbW1fQkhFbHF5TWRObW12QWxjVkZoRlNoZTBweWxmTTFLaGtVdGxxeFljMVZYUDhGRWJONFhjZDI1b0RHbVROS0hRYTd2cE5VYzhkQXpJcTBfVWdJdEYwSHNfbl85eEoyeDVRV0o?oc=5 |
 | Mellerud – Nordalskretsen | changed | https://nordal.naturskyddsforeningen.se/ |
 | Kristinehamn – Föreningen Nordens lokalavdelning Kristinehamn | changed | https://norden.se/ |
 | Kristinehamn – Nördkreatörerna | changed | https://nordkreatorerna.wordpress.com/ |
 | Torsby – Norra Värmlands Konstförening | unverified | https://norravarmlandskonstforening.blogspot.com/ |
-| Kristinehamn – Nybble med omnejds intresseförening | unverified | https://nybbleintresseforening.se/ |
-| Arvika – Tjejjouren Miriam | changed | https://old.intranet.roks.se/hittaenjour |
 | Årjäng – O.O.Design Optikpraktik | changed | https://oodesign.se/ |
-| Kristinehamn – Österviks kapell ideell förening | unverified | https://osterviks-kapell.se/ |
+| Kristinehamn – Österviks kapell ideell förening | changed | https://osterviks-kapell.se/ |
 | Kristinehamn – Brottsofferjouren Östra Värmland | changed | https://ostravarmland.boj.se/ |
 | Karlstad – Värmlands Parasportförbund | changed | https://parasport.se/distrikt/varmland |
 | Bengtsfors – Västra Götalands Parasportförbund | changed | https://parasport.se/distrikt/vastra-gotaland |
@@ -360,7 +341,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Karlstad – PRO Marieberg | changed | https://pro.se/marieberg |
 | Karlstad – Prostatacancerföreningen Värmland | changed | https://prostatacancerforbundet.se/om-oss/patientforeningar/varmland/prostatacancerforeningen-varmland/ |
 | Karlstad – Prostatacancerföreningen Värmland | changed | https://prostatacancerforbundet.se/om-oss/patientforeningar/varmland/prostatacancerforeningen-varmland/om-oss/kontakt/ |
-| Säffle – First Royal | unverified | https://royal.se/restaurang/ |
 | Kristinehamn – Rudskoga bygdegårdsförening; Kristinehamn – Rudskoga hembygdsförening | changed | https://rudskoga.se/ |
 | Säffle; Säffle – Aktiespararna Säffle/Åmål; Säffle – Apollon Millesviks kulturförening; Säffle – Billeruds Bridgeklubb; Säffle – Brottsofferjouren Värmland – Säffle; Säffle – Byälvens FVOF; Säffle – Centrumkyrkans Församling; Säffle – Demensföreningen Säffle-Åmål-Grums; Säffle – EFS Missionsförsaml. V. Nysäter; Säffle – EFS Stora Backa Scout; Säffle – EFS-Kyrkan i Säffle; Säffle – Equmenia Svanskog; Säffle – Equmenia Säffle; Säffle – Eskilsäters Byalag; Säffle – FUB (För. För Utv.störda Barn); Säffle – Friskvården i Värmland/Säffle friskvårdscentral; Säffle – Funktionsrätt Säffle; Säffle – Företagarna Säffle; Säffle – Föräldraföreningen i Svanskog; Säffle – Gillberga 4H-klubb; Säffle – Gillberga Byalag; Säffle – Gillberga Bygdegårdsförening; Säffle – Gillberga FF; Säffle – Gillberga FVOF; Säffle – Gillberga Folkets Husförening; Säffle – Gillberga Kulturförening; Säffle – Gillberga LRF-avdelning; Säffle – Gillberga Sportfiskeklubb; Säffle – Gillberga Ungdomsförening; Säffle – Gillberga–Kila kyrkokör; Säffle – Hjärt och Lungsjukas Förening i Säffle; Säffle – Huggenäs Byalag; Säffle – Huggenäs Bygdegårdsförening; Säffle – Husföreningen Silvénska villan; Säffle – Häljebols Bygdegårdsförening; Säffle – IF Draken; Säffle – IOGT-NTO Säffle; Säffle – Kila Östra Bygdegårdsförening; Säffle – Kurdiska sociala kulturföreningen i Säffle; Säffle – Källarbackens Intresseförening; Säffle – Lions Club Säffle; Säffle – Luröskärgårdens Natur och Kulturförening; Säffle – Långseruds Byalag; Säffle – Långseruds Bygdegårdsförening; Säffle – Långseruds FVOF; Säffle – Långseruds Folkets Husförening; Säffle – Långseruds Kulturförening; Säffle – Långseruds Ungdomsförening; Säffle – Långseruds kyrkokör; Säffle – Lönnskogs Folkets Husförening; Säffle – Majblomman Säffle; Säffle – Norra Eds Bygdegårdsförening; Säffle – PRO Samorganisation Säffle; Säffle – PRO Svanskog-Långserud; Säffle – PRO Säffle; Säffle – RPG Säffle; Säffle – RSMH Säffle; Säffle – Rädda Barnen Säffle; Säffle – SKPF Säffle; Säffle – SPF Seniorerna Säfflebygden; Säffle – SPF Seniorerna Värmlandsnäs; Säffle – Skäggebyns Bygdegårdsförening; Säffle – Svanskogs Byalag; Säffle – Svanskogs Bygdegårdsförening; Säffle – Svanskogs Båtklubb; Säffle – Svanskogs FVOF; Säffle – Svanskogs Folkets Husförening; Säffle – Svanskogs Gymnastikförening; Säffle – Svanskogs Kulturförening; Säffle – Svanskogs Kunibakai Karateförening; Säffle – Svanskogs Ungdomsförening; Säffle – Svanskogs kyrkokör; Säffle – Säffle 4H-klubb; Säffle – Säffle Anhörigförening; Säffle – Säffle Badmintonklubb; Säffle – Säffle Bordtennisklubb; Säffle – Säffle Bouleklubb; Säffle – Säffle Bowlingklubb; Säffle – Säffle Bridgeklubb; Säffle – Säffle Brukshundsklubb; Säffle – Säffle Båtklubb; Säffle – Säffle Centerkrets; Säffle – Säffle Civilförsvarsförening; Säffle – Säffle Cykelklubb; Säffle – Säffle Dartklubb; Säffle – Säffle Diabetesförening; Säffle – Säffle Discgolfklubb; Säffle – Säffle Finska Förening; Säffle – Säffle Folkdanslag; Säffle – Säffle Folkets Husförening; Säffle – Säffle Fotoklubb; Säffle – Säffle Friidrottsklubb; Säffle – Säffle Företagarförening; Säffle – Säffle Försvarsutbildningsförening; Säffle – Säffle Gymnastikförening; Säffle – Säffle Hockeyclub; Säffle – Säffle Hundungdom; Säffle – Säffle Internationella Förening; Säffle – Säffle Kanotklubb; Säffle – Säffle Koloniträdgårdsförening; Säffle – Säffle Kristdemokratiska förening; Säffle – Säffle Kulturförening; Säffle – Säffle Kvinnojour; Säffle – Säffle Körsällskap; Säffle – Säffle LRF-avdelning; Säffle – Säffle Liberalförening; Säffle – Säffle MC-klubb; Säffle – Säffle Miljöpartiavdelning; Säffle – Säffle Moderatförening; Säffle – Säffle Motorbåtssällskap; Säffle – Säffle Motorhistoriska Förening; Säffle – Säffle Motorklubb; Säffle – Säffle Musikförening; Säffle – Säffle Musikkår; Säffle – Säffle Naturskyddsförening; Säffle – Säffle Nykterhetsförening; Säffle – Säffle Orienteringsklubb; Säffle – Säffle Parasportförening; Säffle – Säffle Parkourförening; Säffle – Säffle Pingstförsamling; Säffle – Säffle Radioamatörklubb; Säffle – Säffle Reumatikerförening; Säffle – Säffle Rotaryklubb; Säffle – Säffle Röda Korskrets; Säffle – Säffle SK ungdom; Säffle – Säffle Scoutkår; Säffle – Säffle Sjöräddningsförening; Säffle – Säffle Släktforskarförening; Säffle – Säffle Socialdemokratiska Förening; Säffle – Säffle Somaliska Förening; Säffle – Säffle Soroptimistklubb; Säffle – Säffle Sportfiskeklubb; Säffle – Säffle Sverigedemokratiska förening; Säffle – Säffle Tennisklubb; Säffle – Säffle Ungdomsförening; Säffle – Säffle Veteranfordonsklubb; Säffle – Säffle Villaägareförening; Säffle – Säffle Vänsterpartiförening; Säffle – Säffle handbollsklubb; Säffle – Säffle kyrkokör; Säffle – SäffleOperan; Säffle – Säfflebygdens Hembygdsförening; Säffle – Säfflebygdens Pensionärsförening; Säffle – Säffleklotet; Säffle – Södra Ny Byalag; Säffle – Three Kings Muay Thai IF; Säffle – Tveta Byalag; Säffle – Värmlandsbro Byalag; Säffle – Värmlandsbro Bygdegårdsförening; Säffle – Värmlandsbro Folkets Husförening; Säffle – Värmlandsbro Sportklubb; Säffle – Värmlandsnäs 4H-klubb; Säffle – Värmlandsnäs Byalag; Säffle – Värmlandsnäs Bygdegårdsförening; Säffle – Värmlandsnäs Båtklubb; Säffle – Värmlandsnäs FVOF; Säffle – Värmlandsnäs Jaktskytteklubb; Säffle – Värmlandsnäs Kulturförening; Säffle – Värmlandsnäs LRF-avdelning; Säffle – Värmlandsnäs Ungdomsförening; Säffle – Älvenäs Bågskytteklubb; Säffle – Ölseruds Byalag | broken | https://saffle.ibgo.se/AssociationRegister |
 | Säffle | changed | https://saffle.se/ |
@@ -376,12 +356,9 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Säffle – Säffle Motorbåtssällskap | changed | https://safflemotorbatssallskap.se/ |
 | Säffle – Säffle Musikförening | unverified | https://safflemusikforening.se/ |
 | Säffle – SäffleOperan | changed | https://saffleoperan.se/ |
-| Säffle – Säfflebygdens Trädgårdssällskap | unverified | https://saffletradgard.se/ |
-| Saffran & Vitlök; Sunne – Saffran & Vitlök | unverified | https://saffranvitlok.se/ |
-| Sagolika Löven | unverified | https://sagolikaloven.se/ |
-| Sunne – Sagolika Löven | unverified | https://sagolikaloven.se/dagens-lunch.html |
+| Saffran & Vitlök; Sunne – Saffran & Vitlök | changed | https://saffranvitlok.se/ |
+| Sagolika Löven | changed | https://sagolikaloven.se/ |
 | Sagolika Sunne; Sunne – Sagolika Sunne | changed | https://sagolikasunne.se/ |
-| Storfors – Sandras Serviceteam | unverified | https://sandras-serviceteam.se/ |
 | Kil – Sannerudskyrkans barn- och ungdomsverksamhet | changed | https://sannerudskyrkan.se/ |
 | Kil – Equmenia Kil Scout | changed | https://sannerudskyrkan.se/scout/ |
 | Säffle – Säffle Sportklubb | unverified | https://sefflesportklubb.se/start/ |
@@ -389,7 +366,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Bengtsfors; Bengtsfors – Felanmäl till rätt ansvarig | unverified | https://service.bengtsfors.se/MenuGroup2.aspx?groupId=2 |
 | Arvika – Jössehäringarnas Folkdansare | changed | https://sites.google.com/view/arvikafolk/startsida |
 | Kil – Kils Karateförening | changed | https://sites.google.com/view/kils-karate/start |
-| Grums – Radioklubben SK4IL | unverified | https://sk4il.se/ |
+| Grums – Radioklubben SK4IL | changed | https://sk4il.se/ |
 | Hammarö – Skoghalls Båtsällskap | changed | https://skoghallsbat.se/ |
 | Filipstad | changed | https://skolmaten.se/api/4/rss/week/ferlinskolan?locale=sv |
 | Munkfors | changed | https://skolmaten.se/api/4/rss/week/forsnasskolan?locale=sv |
@@ -400,7 +377,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Karlstad – SPF Seniorerna Väse-Fågelvik | changed | https://spf.se/vasefagelvik |
 | Hammarö – SPF Seniorerna Hammarö | changed | https://spfseniorerna.se/hammaro |
 | Kristinehamn – Synskadades Riksförbund SRF Östra Värmland | unverified | https://srfostra.se/ |
-| Karlstad – Värmlands Släktforskarförening | unverified | https://start.varmlandsrotter.se/ |
+| Karlstad – Värmlands Släktforskarförening | changed | https://start.varmlandsrotter.se/ |
 | Bengtsfors – Gustavsfors IBK; Bengtsfors – Herr – Division 4 östra | unverified | https://statistik.innebandy.se/ft.aspx?flid=125810&scr=teamresult |
 | Bengtsfors – Billingsfors IBK; Bengtsfors – Herr – Division 4 västra | unverified | https://statistik.innebandy.se/ft.aspx?flid=3485&scr=teamresult |
 | Arvika – Fri Natur Stömneskog | unverified | https://stomneskog.se/ |
@@ -412,7 +389,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Årjäng – Nordmarkens Innebandyförening | changed | https://svenskalag.se/nibf |
 | Karlstad – Karlstad Trädgårdsförening | changed | https://svensktradgard.se/tradgardsforeningar/karlstads-tradgardssallskap/ |
 | Kristinehamn – Kristinehamns trädgårdsförening | changed | https://svensktradgard.se/tradgardsforeningar/kristinehamns-tradgardsforening/ |
-| Mellerud – Kanyas Café & Restaurang | unverified | https://thairestaurangen.se/dagens-lunch/ |
 | Arvika – Tjejjouren Miriam | unverified | https://tjejjourenmiriam.se/ |
 | Kristinehamn – Warnums Bygdegårdsförening | unverified | https://torpasensbygdegard.se/ |
 | Torsby; Torsby – 2571 Vågbrytaren av IOGT-NTO; Torsby – Aktiviteter i marksamverkan; Torsby – Allmännyttiga Södra Finnskoga Byalag; Torsby – Ambjörby Byalag; Torsby – Ambjörby Bygdeförening; Torsby – Ambjörby Bygdegårdsförening; Torsby – Ambjörby FVOF; Torsby – Ambjörby Folkets Husförening; Torsby – Ambjörby Hembygdsförening; Torsby – Ambjörby Ungdomsförening; Torsby – Arnsjöns Fritidsförening; Torsby – Astma-och Allergiför. i N Värmland; Torsby – Backa-Dalby Bygdeförening; Torsby – Bada FVO; Torsby – Bada IF; Torsby – Badabygdens Byforskning; Torsby – Badasjöarnas Intresseförening; Torsby – Bastvålens Bygdegårdsförening; Torsby – Bergsängs Villaförening Torsby; Torsby – Bjurbergets Byalag; Torsby – Bjurbergets FVOF; Torsby – Bjurbergets Folkpark Älgsjövallen; Torsby – Bjurbergets Hembygdsförening; Torsby – Björbysätras flinka fingrar; Torsby – Björkhälla Fritid; Torsby – Bograngens Byalag; Torsby – Bograngens FVOF; Torsby – Bograngens Hembygdsförening; Torsby – Bovilgårdens Vänner; Torsby – Bowlingklubben Fryken; Torsby – Branäs Alpina Klubb; Torsby – Branäs Byalag; Torsby – Branäs FVOF; Torsby – Bredviken Byalag; Torsby – Bredviken FVOF; Torsby – Bredvistens FVO; Torsby – Brottsofferjouren Värmland – Torsby; Torsby – DHR Torsbyavdelningen; Torsby – Dalby Byalag; Torsby – Dalby Bygdegårdsförening; Torsby – Dalby FVO; Torsby – Dalby Hembygdsförening; Torsby – Dalby JVO; Torsby – Dalby LRF-avdelning; Torsby – Dalby Skyttegille; Torsby – Dalby kyrkokör; Torsby – Digerbergets VVO; Torsby – Elevkåren, Stjerneskolan; Torsby – Elindebols VVO; Torsby – Ennarbol-Åstrands VVOF; Torsby – Equmenia Sysslebäck; Torsby – Equmenia i Torsby; Torsby – Equmenia Östmark; Torsby – FUB Torsby; Torsby – FUB-Sunne/Torsby; Torsby – Femtans FVOF; Torsby – Fensbols IF; Torsby – Finnskoga Bridgesällskap; Torsby – Finnskoga Finska Förening; Torsby – Finnskoga IF; Torsby – Finnskoga Kulturförening; Torsby – Finnskoga LRF-avdelning; Torsby – Finnskoga Motorklubb; Torsby – Finnskoga kyrkokör; Torsby – Folkaktionen Ny Rovdjurspolitik; Torsby – Fria Aktiviteter i Torsby; Torsby – Friluftsfrämjandet Torsby; Torsby – Friskis & Svettis; Torsby – Friskt bete i Klarälvdalen; Torsby – Frykens FVOF Torsby; Torsby – Fryksdalens Stövargille; Torsby – Fryksände Bygdegårdsförening; Torsby – Fryksände Bygdelag; Torsby – Fryksände FVOF; Torsby – Fryksände Hembygdsförening; Torsby – Fryksände Travklubb; Torsby – Fryksände kyrkokör; Torsby – Funktionsrätt Torsby; Torsby – Föreningen Emigration & Historia; Torsby – Föreningen HjärtLung Norra Värmland; Torsby – Föreningen Norden i Torsby; Torsby – Föreningen Östmarksbygden; Torsby – Föreningsrådet Stjärnan; Torsby – Företagarna Torsby; Torsby – Grapplingakademin Torsby IF; Torsby – Gårdsföreningen Vägsjöfors Herrgård; Torsby – Hemgårdsföreningen i Lekvattnet; Torsby – Hole Byalag; Torsby – Hovfjället Ski & Board klubb Torsby; Torsby – Höljes Byalag; Torsby – Höljes Bygdegårdsförening; Torsby – Höljes FVOF; Torsby – Höljes Folkets Hus-förening; Torsby – Höljes Hembygdsförening; Torsby – Höljesbadets intresseförening; Torsby – Hörselskad. för. i N:a Klarälvdalen; Torsby – Hörselskadades Lokalförening; Torsby – IFK Likenäs; Torsby – IOGT-NTO Torsby; Torsby – Ideella Föreningen Överbyns skola; Torsby – Kindsjöns FVOF; Torsby – Klarälvdalens Skoterklubb; Torsby – Klarälvens FVOF Torsby; Torsby – Knutboa i Norra Ny; Torsby – Kongbackens IF; Torsby – Konstfrämjandet; Torsby – Konstföreningen Fri Form; Torsby – Kristinefors Folkets Hus-förening; Torsby – Kulturföreningen Skogsgården; Torsby – Kvistbergets Skol-IF; Torsby – Kårebols VVO; Torsby – Kårebolssäterns bevarande; Torsby – Lekvattnets Byalag; Torsby – Lekvattnets Bygdegårdsförening; Torsby – Lekvattnets FVOF; Torsby – Lekvattnets Folkets Hus-förening; Torsby – Lekvattnets Hembygdsförening; Torsby – Lekvattnets Kulturförening; Torsby – Lekvattnets Petankklubb; Torsby – Lekvattnets Snöskoterklubb; Torsby – Lekvattnets Ungdomsförening; Torsby – Lekvattnets kyrkokör; Torsby – Likenäs Byalag; Torsby – Likenäs FVOF; Torsby – Likenäs Hembygdsförening; Torsby – Likenäs Jaktskytteklubb; Torsby – Likenäs Motorklubb; Torsby – Likenäs VVO; Torsby – Lillskogshöjdens Bygdegårdsförening; Torsby – Lions Club Torsby; Torsby – Ljusnans FVOF Torsby; Torsby – Ljusnans bad- och bastuförening; Torsby – Ljusnedalens Bygdegårdsförening; Torsby – Logen 1868 Fyren; Torsby – Lonesome Drifters Rock´n Roll Club; Torsby – Lonesome Pine Bluegrass & Country As; Torsby – MK Ratten; Torsby – Majblomman Torsby; Torsby – Mangslidälvens FVOF; Torsby – Mattila Idrottsklubb; Torsby – Mattila natur & kulturförening; Torsby – Medskogsälvens FVOF; Torsby – Motionsklubben -70; Torsby – Motionsklubben Finn-Trim; Torsby – Munkebols Gårdsförening; Torsby – Munkebols Vvof; Torsby – Musikföreningen Ge & Hör; Torsby – Mykorrizha Ria; Torsby – Mårbackens Skolhusförening; Torsby – Naturskyddsföreningen Torsby; Torsby – NordVärmlands Släktforskarförening; Torsby – Nordvärmlands Demensförening; Torsby – Nordvärmlands Snöskoterklubb; Torsby – Nordvärmlands Veterantekniker; Torsby – Norra Finnskoga Byalag; Torsby – Norra Finnskoga Bygdegårdsförening; Torsby – Norra Finnskoga FVOF; Torsby – Norra Finnskoga Hembygdsförening; Torsby – Norra Finnskoga Jaktskytteklubb; Torsby – Norra Finnskoga Sångarförening; Torsby – Norra Ny Byalag; Torsby – Norra Ny Bygdegårdsförening; Torsby – Norra Ny FVO; Torsby – Norra Ny Hembygdsförening; Torsby – Norra Ny LRF-avdelning; Torsby – Norra Ny Skytteförening; Torsby – Norra Ny Utveckling Ekonomisk förening; Torsby – Norra Ny kyrkokör; Torsby – Norra Värmlands Konstförening; Torsby – Nyckelvattnets FVO; Torsby – Nyskoga Byalag; Torsby – Nyskoga Bygdegårdsförening; Torsby – Nyskoga FVOF; Torsby – Nyskoga Hembygdsförening; Torsby – Nyskoga kyrkliga syförening; Torsby – Oleby Byalag; Torsby – Oleby Bygdegårdsförening; Torsby – Oleby FVOF; Torsby – Oleby Folkets Husförening; Torsby – Oleby Hembygdsförening; Torsby – Ovansjö Bygdeförening; Torsby – Ovansjö VVO; Torsby – PRO Dalby; Torsby – PRO Dalby Norra; Torsby – PRO Dalby Södra; Torsby – PRO Finnskoga; Torsby – PRO Lekvattnet; Torsby – PRO Norra Finnskoga; Torsby – PRO Norra Ny; Torsby – PRO Stöllet; Torsby – PRO Sysslebäck; Torsby – PRO Södra Finnskoga; Torsby – PRO Torsby; Torsby – PRO Vitsand; Torsby – PRO Vitsand-Nyskoga; Torsby – PRO Östmark; Torsby – Pingstförsamlingen; Torsby – RPG Torsby; Torsby – RSMH - Torsby/Sysslebäck; Torsby – RSMH Torsby; Torsby – RV 62 Event Club; Torsby – Ragnar Sundqvists Vänner; Torsby – Rattsjöskogens VVO; Torsby – Rikkenbergets Hembygdsförening; Torsby – Rinken i Ria; Torsby – Rinns Byalag; Torsby – Rinns Bygdegårdsförening; Torsby – Rinns Folkets Husförening; Torsby – Rinns Hembygdsförening; Torsby – Rädda Barnen Torsby; Torsby – Rännbergs Byalag; Torsby – Rännbergs Bygdegårdsförening; Torsby – Rännbergs Hembygdsförening; Torsby – Rådoms Bygdegårdsförening; Torsby – Råinjärvs intresseförening; Torsby – Röjdans FVOF; Torsby – SKPF Torsby; Torsby – SPF Seniorerna Klarälvdalen; Torsby – SPF Seniorerna Torsby; Torsby – SRF Klarälvdalen; Torsby – Sahlströmsgårdens Vänner; Torsby – Skogsfinska riksorganisationen; Torsby – Skråckarbergets Bad- och Tvättstugeförening; Torsby – Skärmflygarna i Värmland; Torsby – Solviks Bygdegårdsförening; Torsby – Solör-Värmland Finnkulturförening; Torsby – Solør-Värmland Finnkulturförening; Torsby – Sportfiskeklubben Älvkroken; Torsby – Stjerneskolans Skol-IF; Torsby – Stjärnan PLUS; Torsby – Stranna Folkets Hus; Torsby – Stöllets Atletklubb; Torsby – Stöllets Byalag; Torsby – Stöllets Bygdegårdsförening; Torsby – Stöllets FVOF; Torsby – Stöllets Folkets Husförening; Torsby – Stöllets Hembygdsförening; Torsby – Stöllets Ungdomsförening; Torsby – Stöllets VVO; Torsby – Svenneby VVO; Torsby – Sysslebäcks 4H-klubb; Torsby – Sysslebäcks Byalag; Torsby – Sysslebäcks Bygdegårdsförening; Torsby – Sysslebäcks Båtklubb; Torsby – Sysslebäcks FVOF; Torsby – Sysslebäcks Folkets Husförening; Torsby – Sysslebäcks Hembygdsförening; Torsby – Sysslebäcks Kulturförening; Torsby – Sysslebäcks Marknadskommitté; Torsby – Sysslebäcks Missionsförsamling; Torsby – Sysslebäcks Röda Korskrets; Torsby – Sysslebäcks Scoutkår; Torsby – Sysslebäcks Ungdomsförening; Torsby – Sysslebäcks bibliotek; Torsby – Sysslebäcksparken; Torsby – Södra Finnskoga Byalag; Torsby – Södra Finnskoga Bygdegårdsförening; Torsby – Södra Finnskoga FVOF; Torsby – Södra Finnskoga Hembygdsförening; Torsby – Södra Torps Skytteförening; Torsby – Teater- och konsertföreningen Torsby; Torsby – Torsby 4H-klubb; Torsby – Torsby Aikidoklubb; Torsby – Torsby American Car Club; Torsby – Torsby Anhörigförening; Torsby – Torsby Badmintonklubb; Torsby – Torsby Biodlarförening; Torsby – Torsby Brass; Torsby – Torsby Bridgeklubb; Torsby – Torsby Byalag; Torsby – Torsby Bygdegårdsförening; Torsby – Torsby Båtklubb; Torsby – Torsby Centerkrets; Torsby – Torsby Centrumförening; Torsby – Torsby Civilförsvarsförening; Torsby – Torsby Dartklubb; Torsby – Torsby Demensförening; Torsby – Torsby Diabetesförening; Torsby – Torsby Dragspelsklubb; Torsby – Torsby FN-förening; Torsby – Torsby Filatelistklubb; Torsby – Torsby Finnkulturförening; Torsby – Torsby Finska Förening; Torsby – Torsby Flygklubb; Torsby – Torsby Folkdanslag; Torsby – Torsby Folkets Husförening; Torsby – Torsby Fotoklubb; Torsby – Torsby Friska Viljor; Torsby – Torsby Företagarförening; Torsby – Torsby Försvarsutbildningsförening; Torsby – Torsby HC; Torsby – Torsby Hembygdsförening; Torsby – Torsby Hemslöjdsförening; Torsby – Torsby HjärtLung; Torsby – Torsby Hundungdom; Torsby – Torsby Hästförening; Torsby – Torsby Internationella Förening; Torsby – Torsby Islamiska Förening; Torsby – Torsby Jaktskytteklubb; Torsby – Torsby Jaktvårdskrets; Torsby – Torsby Kammarmusikvänner; Torsby – Torsby Kniv- och hantverksförening; Torsby – Torsby Koloniträdgårdsförening; Torsby – Torsby Konstförening; Torsby – Torsby Konsthantverksförening; Torsby – Torsby Kristdemokratiska förening; Torsby – Torsby Kulturförening; Torsby – Torsby Kvinnojour; Torsby – Torsby Kyokoshin-kan karate förening; Torsby – Torsby Körsällskap; Torsby – Torsby LRF-avdelning; Torsby – Torsby Liberalförening; Torsby – Torsby Löparklubb; Torsby – Torsby MC-klubb; Torsby – Torsby Miljöpartiavdelning; Torsby – Torsby Missionsförsamling; Torsby – Torsby Modellflygklubb; Torsby – Torsby Moderatförening; Torsby – Torsby Motorhistoriska Förening; Torsby – Torsby Motorklubb; Torsby – Torsby Motorveteraner; Torsby – Torsby Multisport; Torsby – Torsby Musikförening; Torsby – Torsby Musikkår; Torsby – Torsby Naturskyddsförening; Torsby – Torsby Nykterhetsförening; Torsby – Torsby Parasportförening; Torsby – Torsby Radioamatörklubb; Torsby – Torsby Reumatikerförening; Torsby – Torsby Rotaryklubb; Torsby – Torsby Ryttarsällskap; Torsby – Torsby Röda Korskrets; Torsby – Torsby Samlarförening; Torsby – Torsby Schackklubb; Torsby – Torsby Scoutkår; Torsby – Torsby Segelsällskap; Torsby – Torsby Sjöräddningsförening; Torsby – Torsby Skateförening; Torsby – Torsby Skolidrottsförening; Torsby – Torsby Släktforskarförening; Torsby – Torsby Socialdemokratiska Förening; Torsby – Torsby Somaliska Förening; Torsby – Torsby Soroptimistklubb; Torsby – Torsby Spelförening; Torsby – Torsby Spelmanslag; Torsby – Torsby Stråkorkester; Torsby – Torsby Sverigedemokratiska förening; Torsby – Torsby Teaterförening; Torsby – Torsby Trädgårdsförening; Torsby – Torsby Ungdomsförening; Torsby – Torsby Veteranfordonsklubb; Torsby – Torsby Villaägareförening; Torsby – Torsby Vänsterpartiförening; Torsby – Torsby Vävförening; Torsby – Torsby muslimska förening; Torsby – Torsby pastorat kyrkokör; Torsby – Torsbypantrarna; Torsby – Törntorps Hembygdsförening; Torsby – Uggenäs JVO; Torsby – Ulvhedens Jaktskytteklubb; Torsby – VDN Westie förening; Torsby – Vassjöns FVO; Torsby – Velens FVOF; Torsby – Verdandi avd 376 Skogsgården; Torsby – Vitsands Byalag; Torsby – Vitsands Bygdegårdsförening; Torsby – Vitsands FVOF; Torsby – Vitsands Hembygdsförening; Torsby – Vitsands IF; Torsby – Vitsands Tvättstugeförening; Torsby – Vitsands Ungdomsförening; Torsby – Vitsands VVO; Torsby – Vitsands kyrkokör; Torsby – Värmlands Säterkultur; Torsby – Värnäs Nedre VVO; Torsby – Värnäs VVO; Torsby – Västanviks Byalag; Torsby – Västanviks Bygdegårdsförening; Torsby – Västanviks FVOF; Torsby – Västanviks Hembygdsförening; Torsby – Ångrike Fryksdalen; Torsby – Åsteby Bygdegårdsförening; Torsby – Åstrands Jaktskytteförening; Torsby – Östmarks 4H-klubb; Torsby – Östmarks Byalag; Torsby – Östmarks Bygdegårdsförening; Torsby – Östmarks FVOF; Torsby – Östmarks Folkets Husförening; Torsby – Östmarks Hembygdsförening; Torsby – Östmarks Idrottsförening; Torsby – Östmarks Kulturförening; Torsby – Östmarks LRF-avdelning; Torsby – Östmarks Lokala Utvecklingsgrupp; Torsby – Östmarks Motor och Fritidsförening; Torsby – Östmarks Scoutkår; Torsby – Östmarks Ungdomsförening; Torsby – Östmarks kyrkokör; Torsby – Östmarksbygdens Allians; Torsby – Överbyns Byalag; Torsby – Överbyns FVOF; Torsby – Överbyns Hantverksförening; Torsby – Överbyns Hembygdsförening; Torsby – Övre Frykens FVOF; Torsby – Övre Fryksdalens FVOF | broken | https://torsby.ibgo.se/AssociationRegister |
@@ -435,7 +411,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Årjäng – Nordiska Travmuseet | changed | https://travmuseet.com/ |
 | Torsby – Gårdsföreningen Vägsjöfors Herrgård | changed | https://vagsjofors.se/ |
 | Årjäng – Västra Fågelviks Hbf Vår Gård | broken | https://vargard.wordpress.com/ |
-| Karlstad – Världen i Värmland | unverified | https://varldenivarmland.se/ |
 | Kristinehamn – ABF Cantabile | unverified | https://varmland.abf.se/ |
 | Karlstad – Värmlands Biodlardistrikt | changed | https://varmland.biodlarna.se/ |
 | Karlstad – Brottsofferjouren Värmland | changed | https://varmland.boj.se/ |
@@ -446,13 +421,11 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Karlstad – RFSL Värmland | changed | https://varmland.rfsl.se/ |
 | Karlstad – RFSL Värmland | changed | https://varmland.rfsl.se/verksamhet/vad-vi-gor/ |
 | Karlstad – Värmlands Idrottshistoriska Sällskap | changed | https://varmlandsidrottshistoriskasallskap.klubbenonline.se/ |
-| Karlstad – Värmlands Kaninhopparförening | unverified | https://varmlandskh.se/ |
-| Karlstad – Värmlands Kaninhopparförening | unverified | https://varmlandskh.se/bli-medlem/ |
-| Karlstad – Värmlands Konstförening | unverified | https://varmlandskonstforening.se/ |
+| Karlstad – Värmlands Konstförening | changed | https://varmlandskonstforening.se/ |
 | Karlstad – Värmlands Museumförening | changed | https://varmlandsmuseum.se/varmlands-museiforening/ |
 | Karlstad – Värmlands Ornitologiska Förening | changed | https://varmlandsornitologiska.se/ |
 | Karlstad – Värmlands Teater | changed | https://varmlandsteatern.se/ |
-| Karlstad – Väse Hembygdsförening | unverified | https://vasehembygdsforening.se/ |
+| Karlstad – Väse Hembygdsförening | changed | https://vasehembygdsforening.se/ |
 | Verksamt.se | changed | https://verksamt.se/ |
 | Kristinehamn – Visit Kristinehamn; Visit Kristinehamn | changed | https://visitkristinehamn.se/evenemang/ |
 | Torsby – Visit Torsby; Visit Torsby | changed | https://visittorsby.se/ |
@@ -508,39 +481,39 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Eda – Folktandvården Åmotfors | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Amotfors/ |
 | Arvika – Folktandvården Arvika | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Arvika/ |
 | Bengtsfors – Folktandvården Bengtsfors | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Bengtsfors-Bengtfors/ |
-| Dals-Ed – Folktandvården Ed | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Ed-Ed/ |
-| Forshaga – Folktandvården Forshaga | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Forshaga/ |
+| Dals-Ed – Folktandvården Ed | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Ed-Ed/ |
+| Forshaga – Folktandvården Forshaga | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Forshaga/ |
 | Grums – Folktandvården Grums | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Grums/ |
-| Karlstad – Folktandvården Haga | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Haga-Karlstad/ |
+| Karlstad – Folktandvården Haga | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Haga-Karlstad/ |
 | Hagfors – Folktandvården Hagfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Hagfors/ |
 | Kil – Folktandvården Kil | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Kil/ |
 | Kristinehamn – Folktandvården Kristinehamn | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Kristinehamn/ |
 | Filipstad – Folktandvården Lesjöfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Lesjofors/ |
 | Karlstad – Folktandvården Molkom | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Molkom/ |
 | Munkfors – Folktandvården Munkfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Munkfors/ |
-| Hammarö – Folktandvården Skoghall | changed | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Skoghall/ |
+| Hammarö – Folktandvården Skoghall | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Skoghall/ |
 | Sunne – Folktandvården Sunne | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Sunne/ |
 | Karlstad – Folktandvården Tingvalla | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Tingvalla-Karlstad/ |
 | Torsby – Folktandvården Torsby | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Torsby/ |
 | Karlstad – Folktandvården Våxnäs | unverified | https://www.1177.se/hitta-vard/kontaktkort/Folktandvarden-Vaxnas-Karlstad/ |
 | Arvika – Fysioterapimottagning Mia Måseide | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagning-Mia-Maseide/ |
-| Årjäng – Fysioterapimottagningen Årjäng | changed | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Arjang/ |
+| Årjäng – Fysioterapimottagningen Årjäng | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Arjang/ |
 | Karlstad – Fysioterapimottagningen Centralsjukhuset Karlstad | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Centralsjukhuset-Karlstad-Centralsjukhuset/ |
 | Eda – Fysioterapimottagningen Charlottenberg | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Charlottenberg/ |
 | Filipstad – Fysioterapimottagningen Filipstad | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Filipstad/ |
 | Forshaga – Fysioterapimottagningen Forshaga | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Forshaga/ |
-| Hagfors – Fysioterapimottagningen Hagfors | changed | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Hagfors/ |
+| Hagfors – Fysioterapimottagningen Hagfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Hagfors/ |
 | Hammarö – Hammarö Fysioterapi | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Hammaro-Fysioterapi/ |
 | Arvika – Fysioterapimottagningen Jösse vårdcentral Arvika | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Josse-vardcentral-Arvika/ |
 | Arvika – Fysioterapimottagningen Karin Jansson Ski och Fysio | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Karin-Jansson-Ski-och-Fysio-Arvika/ |
 | Karlstad – Fysioterapimottagningen Kasernhöjden Karlstad | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Kasernhojden-Karlstad/ |
 | Kil – Fysioterapimottagningen Kil | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Kil/ |
 | Kristinehamn – Fysioterapimottagningen Kristinehamn | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Kristinehamn/ |
-| Munkfors – Fysioterapimottagningen Munkfors | changed | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Munkfors/ |
+| Munkfors – Fysioterapimottagningen Munkfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Munkfors/ |
 | Säffle – Fysioterapimottagningen Säffle | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Saffle/ |
 | Hammarö – Fysioterapimottagningen Skoghall | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Skoghall/ |
 | Sunne – Fysioterapimottagningen Sunne | unverified | https://www.1177.se/hitta-vard/kontaktkort/Fysioterapimottagningen-Sunne/ |
-| Bengtsfors – Gula villans tandvård | changed | https://www.1177.se/hitta-vard/kontaktkort/Gula-villans-tandvard-Bengtsfors/ |
+| Bengtsfors – Gula villans tandvård | unverified | https://www.1177.se/hitta-vard/kontaktkort/Gula-villans-tandvard-Bengtsfors/ |
 | Arvika – Jourcentralen Arvika | unverified | https://www.1177.se/hitta-vard/kontaktkort/Jourcentralen-Arvika/ |
 | Torsby – Jourcentralen Torsby | unverified | https://www.1177.se/hitta-vard/kontaktkort/Jourcentralen-Torsby/ |
 | Åmål – Medpro Clinic Rehab Åmål | unverified | https://www.1177.se/hitta-vard/kontaktkort/Medpro-Clinic-Rehab-Amal/ |
@@ -548,21 +521,21 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Bengtsfors – Närhälsan Bengtsfors rehabmottagning | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Bengtsfors-rehabmottagning-Bengtsfors/ |
 | Bengtsfors – Närhälsan Bengtsfors vårdcentral | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Bengtsfors-vardcentral-Bengtsfors/ |
 | Bengtsfors – Närhälsan Bengtsfors vårdcentral – Dals Långed | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Bengtsfors-vardcentral-Dals-Langed-Dals-Langed/ |
-| Dals-Ed – Närhälsan Dals-Ed barnavårdscentral | changed | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Dals-Ed-barnavardscentral-Ed/ |
+| Dals-Ed – Närhälsan Dals-Ed barnavårdscentral | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Dals-Ed-barnavardscentral-Ed/ |
 | Dals-Ed – Närhälsan Dals-Ed rehabmottagning | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Dals-Ed-rehabmottagning-Ed/ |
 | Dals-Ed – Närhälsan Dals-Ed vårdcentral | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Dals-Ed-vardcentral-Ed/ |
 | Färgelanda – Närhälsan Färgelanda vårdcentral | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Fargelanda-vardcentral-Fargelanda/ |
-| Mellerud – Närhälsan Mellerud vårdcentral | changed | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Mellerud-vardcentral-Mellerud/ |
+| Mellerud – Närhälsan Mellerud vårdcentral | unverified | https://www.1177.se/hitta-vard/kontaktkort/Narhalsan-Mellerud-vardcentral-Mellerud/ |
 | Kristinehamn – Ögonmottagningen Kristinehamn | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ogonmottagningen-Kristinehamn/ |
 | Torsby – Psykiatrisk mottagning Torsby | unverified | https://www.1177.se/hitta-vard/kontaktkort/Psykiatrisk-mottagning-Torsby/ |
 | Arvika – Sjukhuset Arvika | unverified | https://www.1177.se/hitta-vard/kontaktkort/Sjukhuset-Arvika/ |
-| Torsby – Sjukhuset Torsby | changed | https://www.1177.se/hitta-vard/kontaktkort/Sjukhuset-Torsby/ |
+| Torsby – Sjukhuset Torsby | unverified | https://www.1177.se/hitta-vard/kontaktkort/Sjukhuset-Torsby/ |
 | Forshaga – Tandläkare Erik Hallman | unverified | https://www.1177.se/hitta-vard/kontaktkort/Tandlakare-Erik-Hallman-Forshaga/ |
 | Eda – Ungdomsmottagningen Eda | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Eda/ |
 | Filipstad – Ungdomsmottagningen Filipstad | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Filipstad/ |
 | Forshaga – Ungdomsmottagningen Forshaga | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Forshaga/ |
 | Grums – Ungdomsmottagningen Grums | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Grums/ |
-| Hagfors – Ungdomsmottagningen Hagfors | changed | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Hagfors/ |
+| Hagfors – Ungdomsmottagningen Hagfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Hagfors/ |
 | Hammarö – Ungdomsmottagningen Mörmo Gård Skoghall | unverified | https://www.1177.se/hitta-vard/kontaktkort/Ungdomsmottagningen-Mormo-Gard-Skoghall/ |
 | Munkfors – Vaccinationsmottagning Munkfors | unverified | https://www.1177.se/hitta-vard/kontaktkort/Vaccinationsmottagning-Munkfors/ |
 | Årjäng – Vårdcentralen Årjäng | unverified | https://www.1177.se/hitta-vard/kontaktkort/Vardcentralen-Arjang |
@@ -596,7 +569,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Kil – AB Karl Hedin Bygghandel Kil | changed | https://www.abkarlhedin.se/bygghandel/karta/kil/ |
 | Sunne – AB Karl Hedin Bygghandel Sunne | changed | https://www.abkarlhedin.se/bygghandel/karta/sunne/ |
 | Hammarö – Afasiföreningen Karlstad med omnejd | unverified | https://www.afasivarmland.se/ |
-| Arvika – Älgå Sportklubb | unverified | https://www.algask.se/ |
+| Arvika – Älgå Sportklubb | changed | https://www.algask.se/ |
 | Åmål – Amneruds Måleri & Golvtjänst | unverified | https://www.allabolag.se/foretag/amneruds-m%C3%A5leri-golvtj%C3%A4nst/fengersfors/byggm%C3%A4stare/7VJQ7BCNTI5YDDT |
 | Åmål – DC Elteknik AB | unverified | https://www.allabolag.se/foretag/dc-elteknik-ab/%C3%A5m%C3%A5l/konsulter/2KJ6C0CI5YF3I |
 | Eda – Lässeruds Bygg AB | unverified | https://www.allabolag.se/foretag/l%C3%A4sseruds-bygg-ab/%C3%A5motfors/byggm%C3%A4stare/2K30YZKI5YDDT |
@@ -608,10 +581,8 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Åmål – Åmålstravets Travskola | changed | https://www.amalstravet.se/ |
 | Åmål – Dalslands Travsällskap | changed | https://www.amalstravet.se/mer/dalslands-travsallskap/ |
 | Eda – Åmotfors Atletklubb | unverified | https://www.amotfors-ak.com/ |
-| Eda – Åmotfors Amatörfiskeklubb | unverified | https://www.amotforsafk.se/ |
+| Eda – Åmotfors Amatörfiskeklubb | changed | https://www.amotforsafk.se/ |
 | Eda – Åmotfors IF | changed | https://www.amotforsif.se/ |
-| Eda – Åmotfors Motorklubb | unverified | https://www.amotforsmk.com/ |
-| Karlstad – Anhörigföreningen Karlstad | unverified | https://www.anhorigikarlstad.se/ |
 | Årjäng – Apoteket Årjäng | changed | https://www.apoteket.se/apotek/apoteket-arjang-arjang/ |
 | Forshaga – Apoteket Lärkan | changed | https://www.apoteket.se/apotek/apoteket-larkan-forshaga/ |
 | Mellerud – Apoteket Melleruds Handel | changed | https://www.apoteket.se/apotek/apoteket-melleruds-handel-mellerud/ |
@@ -629,7 +600,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hagfors – Apotek Hjärtat Storgatan 3-5; Hagfors – Apotek Hjärtat Storgatan 3-5 Hagfors | changed | https://www.apotekhjartat.se/hitta-apotek-hjartat/apotek-hjartat-storgatan-3-5-hagfors |
 | Bengtsfors – Apotek Hjärtat Storgatan 7 | changed | https://www.apotekhjartat.se/hitta-apotek-hjartat/apotek-hjartat-storgatan-7-bengtsfors |
 | Arvika – Apotek Hjärtat Torget Arvika | changed | https://www.apotekhjartat.se/hitta-apotek-hjartat/apotek-hjartat-torget-arvika |
-| Arvika – Äppeldalen i Östra Rud | unverified | https://www.appeldalen.se/ |
+| Arvika – Äppeldalen i Östra Rud | changed | https://www.appeldalen.se/ |
 | Åmål – Stödföreningen för Årbols Skolmuseum | changed | https://www.arbolskolmuseum.se/ |
 | Årjäng – Årjängs Båtsällskap | unverified | https://www.arjang.nu/abs |
 | Årjäng – Årjängs Nät | changed | https://www.arjang.se/anet/startsidaarjangsnat/kundservice/driftstorningar.5220.html |
@@ -645,7 +616,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Årjäng – Årjängs Golfklubb | changed | https://www.arjangsgk.se/ |
 | Årjäng – Årjängs Slalomklubb | changed | https://www.arjangsslk.se/ |
 | Årjäng – Nordmarkens Travsällskap | changed | https://www.arjangstravet.se/ |
-| Arvika – Värmlands Arkeologiska Förening | unverified | https://www.arstuga.se/vas |
 | Arvika – Sällskapet Länkarna Arvika | unverified | https://www.arvika.dfsl.se/ |
 | Arvika – Naturskyddsföreningen i Arvikabygden | unverified | https://www.arvika.naturskyddsforeningen.se/ |
 | Arvika; Arvika – Arvika kommun | changed | https://www.arvika.se/ |
@@ -658,16 +628,13 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – Arvika kommun – läsårstider; Arvika – Höstlov; Arvika – Påsklov; Arvika – Sportlov; Arvika – Studiedag; Arvika – Terminsavslutning; Arvika – Terminsstart | changed | https://www.arvika.se/utbildningochbarnomsorg/lovochlasarstider.1714.html |
 | Arvika – Arvika Archery | unverified | https://www.arvikaarcherybk.klubbenonline.se/ |
 | Arvika – Arvika Basket | changed | https://www.arvikabasket.se/ |
-| Arvika – Arvika Boxing Camp | unverified | https://www.arvikabc.com/ |
 | Arvika – Arvika Brukshundklubb | changed | https://www.arvikabrukshundklubb.se/ |
 | Arvika – Arvika Boxningssällskap | unverified | https://www.arvikabs.se/ |
 | Arvika – Arvika Byggservice AB | unverified | https://www.arvikabyggservice.se/ |
-| Arvika – Arvika Fäktclub AFC | unverified | https://www.arvikafencingclub.se/ |
-| Arvika – Arvika Fordonsmuseum, Ideella föreningen Arvika Fordonsmuseum; Arvika – Ideella föreningen Arvika Fordonsmuseum | unverified | https://www.arvikafordon.se/ |
+| Arvika – Arvika Fordonsmuseum, Ideella föreningen Arvika Fordonsmuseum; Arvika – Ideella föreningen Arvika Fordonsmuseum | changed | https://www.arvikafordon.se/ |
 | Arvika – IK Arvika Fotboll | changed | https://www.arvikafotboll.com/ |
 | Arvika – Arvika Handbollsklubb | changed | https://www.arvikahk.se/ |
 | Arvika – Arvika Hockey Club | changed | https://www.arvikahockey.nu/ |
-| Arvika – Arvika Idrottssällskap, AIS | unverified | https://www.arvikais.se/ |
 | Arvika – Arvika Jaktskytteklubb | unverified | https://www.arvikajsk.net/ |
 | Arvika – Arvika Padelsällskap | changed | https://www.arvikapadelsallskap.se/ |
 | Arvika – Föreningen Folkets Park Arvika | unverified | https://www.arvikaparken.se/ |
@@ -677,8 +644,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – Arvika Slalomklubb | changed | https://www.arvikaslk.se/ |
 | Arvika – Arvika Simsällskap | changed | https://www.arvikass.se/ |
 | Arvika – Wermlands Trafvarsällskap | changed | https://www.arvikatravet.com/ |
-| Arvika – ArvikaVärme | unverified | https://www.arvikavarme.se/ |
-| Arvika – Arvika Yankee Car Club | unverified | https://www.arvikayankeecarclub.se/ |
+| Arvika – ArvikaVärme | changed | https://www.arvikavarme.se/ |
 | Mellerud – Åsebro IF | changed | https://www.asebroif.se/ |
 | Bengtsfors – Assemblin El AB Bengtsfors | changed | https://www.assemblin.com/sv/ |
 | Karlstad – Autism Sverige Värmland | changed | https://www.autism.se/varmland/ |
@@ -694,19 +660,18 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Bengtsfors – Bengtsfors kommun – skolmat | broken | https://www.bengtsfors.se/skola-och-utbildning/mat-och-maltider-i-skolan |
 | Bengtsfors – Bengtsfors bibliotek; Bengtsfors – Dals Långeds bibliotek | changed | https://www.bengtsfors.se/uppleva-och-gora/bibliotek |
 | Bengtsfors; Bengtsfors – Sophämtning med aktuell turlista | changed | https://www.bengtsforsenergi.se/kommunala-bolag/bengtsfors-energi-ab/avfall-och-atervinning/sophamtning |
-| Bengtsfors – Bengtsfors Gymnastikklubb | unverified | https://www.bengtsforsgymnastikklubb.se/ |
 | Hagfors – Hagfors bibliotek; Hagfors – Kyrkhedens bibliotek i Ekshärad | unverified | https://www.bibliotekvarmland.se/-/hagfors-bibliotek |
 | Storfors – Bokcirkel våren 2027; Storfors – En rekordrolig förmiddag på bibblan!; Storfors – Handarbetscafé; Storfors – Seniorsurf; Storfors – Spela schack!; Storfors – Språkcafé; Storfors – Storfors bibliotek – Bibliotek Värmland | unverified | https://www.bibliotekvarmland.se/evenemang |
 | Arvika – Studieförbundet Bilda Svealand; Hammarö – Studieförbundet Bilda Svealand | changed | https://www.bilda.nu/ |
 | Eda – Studieförbundet Bilda | changed | https://www.bilda.nu/svealand |
 | Grums – Billeruds Golfklubb | changed | https://www.billerudsgk.se/ |
-| Bengtsfors – Billingsfors IK | unverified | https://www.billingsforsik.net/ |
+| Bengtsfors – Billingsfors IK | changed | https://www.billingsforsik.net/ |
 | Arvika – Filmföreningen Bio Kontrast | changed | https://www.biokontrast.nu/ |
 | Arvika – BK Jösse | unverified | https://www.bkjosse.se/ |
 | Årjäng – Båtklubben Rävarna | unverified | https://www.bkr.tocksfors.se/ |
-| Karlstad – Boxningsklubben 1925/BK Vargen | unverified | https://www.bkvargen1925.se/ |
-| Åmål – Åmåls Bluesförening | unverified | https://www.bluesfest.net/ |
-| Bengtsfors – Bengtsfors Motorbåtsklubb | unverified | https://www.bmbk.se/ |
+| Karlstad – Boxningsklubben 1925/BK Vargen | changed | https://www.bkvargen1925.se/ |
+| Åmål – Åmåls Bluesförening | changed | https://www.bluesfest.net/ |
+| Bengtsfors – Bengtsfors Motorbåtsklubb | changed | https://www.bmbk.se/ |
 | Bengtsfors – By Magdalena Almgren; Bengtsfors – By Magdalena Almgren / Head & Souls | changed | https://www.bokadirekt.se/places/by-magdalena-almgren-134610 |
 | Åmål – Elin's Hälsostudio | changed | https://www.bokadirekt.se/places/elins-halsostudio-129296 |
 | Eda – Fixa Foten | changed | https://www.bokadirekt.se/places/fixa-foten-128931 |
@@ -722,7 +687,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hammarö – Triwo | changed | https://www.bokadirekt.se/places/triwo-48807 |
 | Bengtsfors – Ulrika Thoresson | changed | https://www.bokadirekt.se/places/ulrika-thoresson-bengtsfors-132065 |
 | Filipstad – Brattfors Nya Skytteförening; Filipstad – Bujinkan Filipstad Dojo; Filipstad – Cykelklubben Filip; Filipstad – Filipstads Atletklubb; Filipstad – Filipstads Dykarklubb; Filipstad – Filipstads IBK; Filipstad – Filipstads IF Bandyklubb; Filipstad – Filipstads Idrottsförenings Ishockeyklubb; Filipstad – Filipstads Large Scale RC; Filipstad – Filipstads Motocrossklubb; Filipstad – Filipstads Pistolskytteklubb; Filipstad – Filipstads Skateboardklubb; Filipstad – Filipstads Sportdykarklubb; Filipstad – Filipstads Taekwondo Klubb; Filipstad – Filipstads Tennisklubb; Filipstad – IFK Brattfors; Filipstad – MX Queens; Filipstad – Motions- och Idrottsklubben Varnan; Filipstad – Nordmarks Idrottsförening; Filipstad – Nordmarks Skytteförening; Filipstad – Nykroppa Allmänna Idrottsklubb; Filipstad – Nykroppa Floorballclub; Filipstad – Persbergs Skidförening; Filipstad – Pilipstads Dartklubb; Filipstad – Sportfiskeklubben Wasa | unverified | https://www.bolagsfakta.se/bransch/filipstads-kommun/sport-fritids-och-n%C3%B6jesverksamhet/93/sportklubbars-och-idrottsf%C3%B6reningars-verksamhet/93120 |
-| Grums – Borgviks Utvecklingsråd | unverified | https://www.borgviksutvecklingsrad.se/ |
+| Grums – Borgviks Utvecklingsråd | changed | https://www.borgviksutvecklingsrad.se/ |
 | Åmål – VVS-Teknik Åmål AB | changed | https://www.brabyggfirmor.se/foretag/vvs-teknik-amal-ab |
 | Forshaga – BRIS Region Mitt; Hammarö – BRIS Region Mitt | changed | https://www.bris.se/ |
 | Kristinehamn – Broängskyrkans unga Kristinehamn, en del av Equmenia | changed | https://www.broangskyrkan.se/ |
@@ -755,9 +720,8 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Färgelanda – Dalslands ballongklubb | changed | https://www.dalslandsballongklubb.se/ |
 | Mellerud – Dalslands Konstmuseums Vänner | changed | https://www.dalslandskonstmuseum.se/dalslands-konstmuseums-vanner |
 | Färgelanda – Dals Motorklubb Folkrace | changed | https://www.dalsmotorklubb.se/ |
-| Hammarö – Dancing Team Club Hammarö | unverified | https://www.dancingteam.se/ |
 | Karlstad – Föreningen Dansstudion Karlstad | changed | https://www.dansstudion.nu/ |
-| Forshaga – Deje Alpina Klubb | unverified | https://www.dejealpinaklubb.se/ |
+| Forshaga – Deje Alpina Klubb | changed | https://www.dejealpinaklubb.se/ |
 | Forshaga – Deje Idrottsklubb | changed | https://www.dejeik.se/ |
 | Forshaga – Deje Simsällskap | changed | https://www.dejess.se/ |
 | Kristinehamn – Dementanhörigas förening | changed | https://www.demensforbundet.se/ |
@@ -774,11 +738,10 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Eda – Eda Golfklubb | changed | https://www.edagk.com/ |
 | Eda – Eda Ryttarförening | unverified | https://www.edarf.se/ |
 | Eda – Eda Skyttegille | unverified | https://www.edaskyttegille.com/ |
-| Eda – Edabygdens trädgårdsförening | unverified | https://www.edatradgardsforening.se/ |
-| Åmål – Edsleskogs Byalag | unverified | https://www.edsleskog.com/ |
+| Åmål – Edsleskogs Byalag | changed | https://www.edsleskog.com/ |
 | Hagfors – Ekshärads Golfklubb | unverified | https://www.eksharadsgk.se/ |
 | Arvika – Elbil Sverige / Värmland | changed | https://www.elbilsverige.se/ |
-| Hagfors – Elcenter Hagfors | changed | https://www.elcenterab.se/kontakt/ |
+| Hagfors – Elcenter Hagfors | unverified | https://www.elcenterab.se/kontakt/ |
 | Arvika – Equmenia Arvika; Arvika – Equmenia Arvika - SMU; Arvika – Equmeniakyrkan Arvika | changed | https://www.equmeniakyrkanarvika.se/ |
 | Karlstad – Equmenia Väse | changed | https://www.equmeniakyrkanvase.se/ |
 | Säffle – Eskilsäters IF; Säffle – Herr – Division 7 Värmland västra | changed | https://www.everysport.com/fotboll-herr/lag/eskilsaters-if/12239 |
@@ -915,12 +878,11 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Karlstad – Värmlands Dövas Förening | changed | https://www.facebook.com/varmlandsdovaslansforening |
 | Karlstad – Värmlands Kattklubb | changed | https://www.facebook.com/varmlandskattklubb/ |
 | Karlstad – Värmlands Teater | changed | https://www.facebook.com/varmlandsteaternkarlstad/ |
-| Färgelanda – Färgelanda Brukshundsklubb | unverified | https://www.fargelandabhk.se/ |
 | Färgelanda – Färgelanda IF | changed | https://www.fargelandaif.se/ |
 | Karlstad – Färjestad BK | changed | https://www.farjestadbk.se/ |
 | Karlstad – Färjestads ridklubb | changed | https://www.fark.se/ |
 | Karlstad – FBK Karlstad Fotboll | changed | https://www.fbkkarlstad.se/ |
-| Eda – Folketshusföreningen i Åmotfors | unverified | https://www.fhamotfors.se/ |
+| Eda – Folketshusföreningen i Åmotfors | changed | https://www.fhamotfors.se/ |
 | Filipstad; Filipstad – Brattfors Byalag; Filipstad – Brattfors Bygdegårdsförening; Filipstad – Brattfors FVOF; Filipstad – Brattfors Folkets Husförening; Filipstad – Brattfors Hembygdsförening; Filipstad – Daglösens FVOF; Filipstad – Equmenia Filipstad; Filipstad – Equmenia Lesjöfors; Filipstad – FUB Filipstad; Filipstad – Filipstad kommun; Filipstad – Filipstads 4H-klubb; Filipstad – Filipstads Anhörigförening; Filipstad – Filipstads Bergslags Hembygdsförening; Filipstad – Filipstads Biodlarförening; Filipstad – Filipstads Bouleklubb; Filipstad – Filipstads Bowlingklubb; Filipstad – Filipstads Bridgeklubb; Filipstad – Filipstads Brottsofferjour; Filipstad – Filipstads Brukshundklubb; Filipstad – Filipstads Bågskytteklubb; Filipstad – Filipstads Civilförsvarsförening; Filipstad – Filipstads Cykelförening; Filipstad – Filipstads Dartförening; Filipstad – Filipstads Demensförening; Filipstad – Filipstads Diabetesförening; Filipstad – Filipstads Dragspelsklubb; Filipstad – Filipstads Filmstudio; Filipstad – Filipstads Finska Förening; Filipstad – Filipstads Fiskevårdsförening; Filipstad – Filipstads Folkets Husförening; Filipstad – Filipstads Folkets Parkförening; Filipstad – Filipstads Fotoklubb; Filipstad – Filipstads Friluftsfrämjande; Filipstad – Filipstads Frimärksklubb; Filipstad – Filipstads Funktionsrättsförening; Filipstad – Filipstads Företagarförening; Filipstad – Filipstads Försvarsutbildningsförening; Filipstad – Filipstads Golfklubb; Filipstad – Filipstads Gruvhistoriska Förening; Filipstad – Filipstads Gymnastikförening; Filipstad – Filipstads HjärtLung; Filipstad – Filipstads Hundungdom; Filipstad – Filipstads Internationella Förening; Filipstad – Filipstads Islamiska Kulturförening; Filipstad – Filipstads Islandshästförening; Filipstad – Filipstads Jaktskytteklubb; Filipstad – Filipstads Jaktvårdskrets; Filipstad – Filipstads Järnvägshistoriska Förening; Filipstad – Filipstads Kanotklubb; Filipstad – Filipstads Koloniträdgårdsförening; Filipstad – Filipstads Konstförening; Filipstad – Filipstads Korpen; Filipstad – Filipstads Kvinnojour; Filipstad – Filipstads Körsällskap; Filipstad – Filipstads LRF-avdelning; Filipstad – Filipstads MC-klubb; Filipstad – Filipstads Missionsförsamling; Filipstad – Filipstads Motorhistoriska Förening; Filipstad – Filipstads Motorklubb; Filipstad – Filipstads Musikförening; Filipstad – Filipstads Musikkår; Filipstad – Filipstads Naturskyddsförening; Filipstad – Filipstads Nykterhetsförening; Filipstad – Filipstads Parasportförening; Filipstad – Filipstads Pingstförsamling; Filipstad – Filipstads Radioamatörklubb; Filipstad – Filipstads Rotaryklubb; Filipstad – Filipstads Ryttarsällskap; Filipstad – Filipstads Röda Korskrets; Filipstad – Filipstads Samlarförening; Filipstad – Filipstads Schackklubb; Filipstad – Filipstads Scoutkår; Filipstad – Filipstads Skidförening; Filipstad – Filipstads Släktforskarförening; Filipstad – Filipstads Somaliska Förening; Filipstad – Filipstads Soroptimistklubb; Filipstad – Filipstads Spelförening; Filipstad – Filipstads Teaterförening; Filipstad – Filipstads Trädgårdsförening; Filipstad – Filipstads Ungdomsförening; Filipstad – Filipstads Vandrarklubb; Filipstad – Filipstads Veteranfordonsklubb; Filipstad – Filipstads Villaägareförening; Filipstad – Filipstads församling kyrkokör; Filipstad – Filipstads kommun – uppleva och göra; Filipstad – Färnsjöns FVOF; Filipstad – Företagarna Filipstad; Filipstad – Gåsborns Hembygdsförening; Filipstad – IOGT-NTO Filipstad; Filipstad – Lersjöns FVOF; Filipstad – Lesjöfors Brukshundklubb; Filipstad – Lesjöfors Byalag; Filipstad – Lesjöfors FVOF; Filipstad – Lesjöfors Folkets Husförening; Filipstad – Lesjöfors Hembygdsförening; Filipstad – Lesjöfors IF; Filipstad – Lesjöfors Kulturförening; Filipstad – Lesjöfors Motorklubb; Filipstad – Lesjöfors Museumförening; Filipstad – Lesjöfors Skidklubb; Filipstad – Lesjöfors Skytteförening; Filipstad – Lesjöfors Ungdomsförening; Filipstad – Lesjöfors kyrkokör; Filipstad – Lions Club Filipstad; Filipstad – Långbans Byalag; Filipstad – Långbans Gruvbyförening; Filipstad – Långbans Hembygdsförening; Filipstad – Majblomman Filipstad; Filipstad – Neuroförbundet Filipstad; Filipstad – Nordmarkens FVOF; Filipstad – Nordmarks Byalag; Filipstad – Nordmarks Bygdegårdsförening; Filipstad – Nordmarks Hembygdsförening; Filipstad – Nykroppa Byalag; Filipstad – Nykroppa Bygdegårdsförening; Filipstad – Nykroppa FVOF; Filipstad – Nykroppa Folkets Husförening; Filipstad – Nykroppa Hembygdsförening; Filipstad – Nykroppa Kulturförening; Filipstad – Nykroppa Skytteförening; Filipstad – Nykroppa Ungdomsförening; Filipstad – Nykroppa kyrkokör; Filipstad – PRO Filipstad; Filipstad – PRO Lesjöfors; Filipstad – PRO Nykroppa; Filipstad – Persbergs Byalag; Filipstad – Persbergs Bygdegårdsförening; Filipstad – Persbergs Hembygdsförening; Filipstad – RPG Filipstad; Filipstad – RSMH Filipstad; Filipstad – Reumatikerföreningen Filipstad; Filipstad – Rädda Barnen Filipstad; Filipstad – Rämmens Byalag; Filipstad – Rämmens Hembygdsförening; Filipstad – SKPF Filipstad; Filipstad – SPF Seniorerna Filipstad; Filipstad – SPF Seniorerna Lesjöfors; Filipstad – Saxåns FVOF; Filipstad – Värmlandsberg Kulturförening; Filipstad – Yngens FVOF; Filipstads kommun – uppleva och göra | changed | https://www.filipstad.se/ |
 | Filipstad – Filipstad kommun – läsårstider; Filipstad – Höstlov; Filipstad – Lovdag; Filipstad – Påsklov; Filipstad – Sportlov; Filipstad – Terminsavslutning; Filipstad – Terminsstart | changed | https://www.filipstad.se/toppmeny/barnochutbildning/lasarstider.808.html |
 | Filipstad – Filipstad kommun – skolmat | changed | https://www.filipstad.se/toppmeny/barnochutbildning/matsedelinomskolan.645.html |
@@ -934,12 +896,9 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Filipstad – Spångbergshallen Bad | changed | https://www.filipstad.se/toppmeny/upplevaochgora/sportochfritid/simhallenspangbergshallenbad.1504.html |
 | Filipstadsbostäder | changed | https://www.filipstadsbostader.se/ledigt/lagenhet |
 | Bengtsfors – Filmföreningen på Dal; Dals-Ed – Filmföreningen på Dal | changed | https://www.filmfestivalpadal.se/ |
-| Arvika – Solor-Värmland Finnkulturförening | unverified | https://www.finnkultur.net/ |
-| Arvika – Fiskeviks Idrottsförening | unverified | https://www.fiskevik.se/ |
 | Färgelanda – Färgelanda Judoklubb | changed | https://www.fjk.se/ |
 | Arvika – Folkuniversitetet | changed | https://www.folkuniversitetet.se/ |
 | Hammarö – Folkuniversitetet | changed | https://www.folkuniversitetet.se/karlstad |
-| Arvika – Föreningsarkivet i Värmland; Hammarö – Föreningsarkivet i Värmland; Kristinehamn – Föreningsarkivet i Värmland | unverified | https://www.foreningsarkiv.se/ |
 | Karlstad – Företagarna Karlstad | changed | https://www.foretagarna.se/foreningar/sodra-varmland/ |
 | Försäkringskassan | changed | https://www.forsakringskassan.se/privatperson |
 | Forshaga; Forshaga – Forshaga kommun | changed | https://www.forshaga.se/ |
@@ -956,11 +915,9 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Forshaga kommun – uppleva och göra; Forshaga – Forshaga kommun – uppleva och göra | changed | https://www.forshaga.se/upplevaochgora.html |
 | Forshaga – Forshaga bibliotek | changed | https://www.forshaga.se/upplevaochgora/bibliotek.4.725330be11efa4b0a3f80003519.html |
 | Forshaga – Klarälvsbadet | changed | https://www.forshaga.se/upplevaochgora/idrottmotionochfriluftsliv/klaralvsbadet.4.2125f62918bcc1d23309fa6.html |
-| Forshaga – Forshaga Atletklubb | unverified | https://www.forshagaak.se/ |
-| Forshaga – Forshaga Brukshundklubb | unverified | https://www.forshagabk.se/ |
+| Forshaga – Forshaga Atletklubb | changed | https://www.forshagaak.se/ |
 | Forshagabostäder | changed | https://www.forshagabostader.se/ |
 | Forshaga – ForshagaDeje Golfklubb | unverified | https://www.forshagadejegk.se/ |
-| Forshaga – Forshaga Folkets Park | unverified | https://www.forshagafolketspark.com/ |
 | Forshaga – Forshaga Handbollsklubb | changed | https://www.forshagahandboll.se/ |
 | Forshaga – Forshaga Idrottsförening | changed | https://www.forshagaif.se/ |
 | Åmål – Åmåls Försvarsutbildningsförening | unverified | https://www.forsvarsutbildarna.se/bohuslan-dal/forening/amals-forsvarsutbildningsforening/ |
@@ -981,7 +938,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Sunne – Fritidsbanken Sunne | changed | https://www.fritidsbanken.se/fritidsbank/sunne/ |
 | Torsby – Fritidsbanken Torsby | changed | https://www.fritidsbanken.se/fritidsbank/torsby/ |
 | Karlstad – FUB Karlstad med omnejd | changed | https://www.fub.se/lokal/fub-karlstad-med-omnejd/ |
-| Karlstad – Funktionsrätt Karlstad | unverified | https://www.funktionsrattkarlstad.se/ |
+| Karlstad – Funktionsrätt Karlstad | changed | https://www.funktionsrattkarlstad.se/ |
 | Åmål – Galleri Olika | changed | https://www.galleriolika.com/ |
 | Bengtsfors – Bengtsforstraktens Hembygdsförening | changed | https://www.gammelgarden.com/ |
 | Säffle – Gillberga Skidklubb | unverified | https://www.gillbergask.com/ |
@@ -1002,9 +959,8 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Grums – Borgviks lekplats; Grums – Floravägens lekplats; Grums – Karlbergs lekplats; Grums – Medskogs lekplats; Grums – Mossens lekplats; Grums – Segmons lekplats; Grums – Slottsbrons lekplats; Grums – Violvägens lekplats | changed | https://www.grums.se/upplevagora/idrottochfritid/lekplatser.10112.html |
 | Grums – Grums IBK | changed | https://www.grumsibk.se/ |
 | Grums – Grums Slalomklubb | unverified | https://www.grumsslk.se/ |
-| Forshaga – GS-86 AIF | unverified | https://www.gs86.se/ |
 | Arvika – Gunnarskogs Bygdelag | changed | https://www.gunnarskog.nu/ |
-| Arvika – Mârtens-Alliansen Gunnarskog | unverified | https://www.gunnerskemarten.se/ |
+| Arvika – Mârtens-Alliansen Gunnarskog | changed | https://www.gunnerskemarten.se/ |
 | Hagfors; Hagfors – Felanmälan; Hagfors – Hagfors Fotbollsallians; Hagfors – IK Vikings Idrottsallians; Hagfors – Laddinfrastruktur; Hagfors – Parkering; Hagfors – Renhållning och gator; Hagfors – Snöröjning och halkbekämpning; Hagfors – Vatten, avlopp och driftinformation | changed | https://www.hagfors.se/ |
 | Hagfors – Hagfors kommun – skolmat | changed | https://www.hagfors.se/forskola-skola-och-utbildning/skolskjuts-mat-och-schema/skolmatsedel |
 | Hagfors; Hagfors – Räddningstjänsten Hagfors | changed | https://www.hagfors.se/kommun-och-politik/trygg-och-saker/kris-och-beredskap |
@@ -1014,7 +970,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hagfors – Gröcken badplats; Hagfors – Lakenesjön, Sörby badplats; Hagfors – Lemundtjärn, Edebäck badplats; Hagfors – Lidsjön, Lidsbron badplats; Hagfors – Rådasjön, Åsarnabadet; Hagfors – Rådastrand; Hagfors – Uvån, Gatabadet | changed | https://www.hagfors.se/undersidor/fritid-och-kultur/badplatser.html |
 | Hagfors – Gatabadet; Hagfors – Gröcken; Hagfors – Lemundtjärn; Hagfors – Lidsbron; Hagfors – Rådastrand; Hagfors – Uddeholmsbadet | changed | https://www.hagfors.se/uppleva-och-gora/bad-simhall-och-strand/badplatser-och-vattenkvalitet |
 | Hagforshem | changed | https://www.hagforshem.se/ |
-| Hagfors – Hagfors Motorklubb | unverified | https://www.hagforsmk.se/ |
 | Hagfors – Hagfors SFK | unverified | https://www.hagforssfk.se/ |
 | Hallå konsument | changed | https://www.hallakonsument.se/ |
 | Bengtsfors – Föreningen Halmens Hus; Bengtsfors – Halmens Hus | changed | https://www.halmenshus.com/ |
@@ -1023,11 +978,10 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hammarö – Hammarö Gymnastikförening | changed | https://www.hammarogf.se/ |
 | Hammarö – Hammarö Golfklubb | changed | https://www.hammarogk.se/ |
 | Hammarö – Hammarö Kammarkör | changed | https://www.hammarokammarkor.se/ |
-| Hammarö – Hammarö Konstförening | unverified | https://www.hammarokonst.se/ |
-| Arvika – Ideella föreningen Hantverksmagasinets Vänner | unverified | https://www.hantverksmagasinet.net/ |
+| Hammarö – Hammarö Konstförening | changed | https://www.hammarokonst.se/ |
+| Arvika – Ideella föreningen Hantverksmagasinets Vänner | changed | https://www.hantverksmagasinet.net/ |
 | Forshaga – Abborrtjärn badplats; Forshaga – Skivtjärn badplats; Forshaga – Västra Örten badplats | unverified | https://www.havochvatten.se/badplatser-och-badvatten/hitta-din-badplats.html |
 | Arvika – Hbtqiarvika | broken | https://www.hbtqiarvika.se/hem |
-| Arvika – Hot Country Liners Arvika | unverified | https://www.hclarvika.se/ |
 | Forshaga – Övre Ulleruds Hembygdsförening | unverified | https://www.hembygd.se/ |
 | Arvika – Älgå Hembygdsförening | unverified | https://www.hembygd.se/alga/ |
 | Karlstad – Alsters Hembygdsförening | unverified | https://www.hembygd.se/alster |
@@ -1058,10 +1012,8 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Karlstad – Värmlands Hembygdsförbund | unverified | https://www.hembygd.se/varmland |
 | Karlstad – Värmlands Hembygdsförbund | unverified | https://www.hembygd.se/varmland/about |
 | Årjäng – Hembygd och Fornminnesföreningen Nordmarksstugan | unverified | https://www.hembygd/varmland/nordmarksstugan |
-| Säffle – Värmlandsnäs Hembygdsgille | unverified | https://www.hembygdsgillet.com/ |
 | Arvika – Henrys Bygg | changed | https://www.henrysbygg.se/ |
 | Karlstad – Hertzöga Bollklubb | changed | https://www.hertzogabk.se/ |
-| Arvika – Hillringsberg Folkets Park | unverified | https://www.hillringsbergsparken.se/ |
 | Bengtsfors – Larssons Maskiner i Bengtsfors AB | changed | https://www.hitta.se/bengtsfors/f%C3%B6retag/2 |
 | Bengtsfors – Elinstallationer i Bengtsfors AB | changed | https://www.hitta.se/elinstallation%2Bbengtsfors/f%C3%B6retag/2 |
 | Åmål – Meiron Måleri AB | changed | https://www.hitta.se/f%C3%B6retagsinformation/meiron%2Bm%C3%A5leri%2Bab/5569578478 |
@@ -1085,7 +1037,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Årjäng – Hyresgästföreningen Årjäng | changed | https://www.hyresgastforeningen.se/ |
 | Karlstad – I2 Skytteförening | changed | https://www.i2skf.se/ |
 | Hammarö – ICA Supermarket Skoghall | unverified | https://www.ica.se/butiker/supermarket/hammaro/ica-supermarket-skoghall-1003506/tjanster/lunch/ |
-| Arvika – Idja Islandshästförening | unverified | https://www.idja.se/ |
 | Karlstad – IF Boltic Karlstad | changed | https://www.ifboltic.com/ |
 | Karlstad – IF Boltic Karlstad | broken | https://www.ifboltic.com/sida/?ID=522652 |
 | Karlstad – IF Göta Karlstad | changed | https://www.ifgota.se/ |
@@ -1106,7 +1057,7 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – IOGT-NTO Arvika | changed | https://www.iogt.se/ |
 | Arvika – IOGT-NTO:s Juniorförening Moviekids; Arvika – Movendi Arvika | broken | https://www.iogt.se/varmland/foreningsinfo |
 | Arvika – Manskören IRIS | unverified | https://www.iriskoren.se/ |
-| Arvika – Jössebygdens Trädgårdsförening | unverified | https://www.jossebygden.se/ |
+| Arvika – Jössebygdens Trädgårdsförening | changed | https://www.jossebygden.se/ |
 | Arvika – Jössefiskarna | unverified | https://www.jossefiskarna.se/ |
 | Arvika – Jössefors IK | changed | https://www.josseforsik.se/ |
 | Arvika – Jösse MC | unverified | https://www.jossemc.se/ |
@@ -1114,37 +1065,34 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Kil – Kils AIK Ishockeyklubb | changed | https://www.kaikhockey.se/ |
 | Säffle – Källarbackens Intresseförening | unverified | https://www.kallarbacken.se/ |
 | Karlstad – Karlstads Kammarkör | changed | https://www.kammarkoren.nu/ |
-| Kristinehamn – Kristinehamn Kyokushin Karate-Do | unverified | https://www.kampsporten.se/ |
 | Karlstad – Karlstad Karateklubb | changed | https://www.karlstad-karate.nu/ |
 | Karlstad – Karlstad Karateklubb | changed | https://www.karlstad-karate.nu/start/tr%C3%A4na-karate |
 | Karlstad – Karlstad – restauranger och lunch | unverified | https://www.karlstad.com/restauranger |
+| Karlstad – Karlstad Badmintonklubb | unverified | https://www.karlstadbadminton.se/ |
 | Karlstad – Karlstad Båtklubb | changed | https://www.karlstadbatklubb.se/ |
 | Karlstad – IF Karlstad Fotboll | changed | https://www.karlstadfotboll.com/ |
 | Karlstad – Karlstad IBF | changed | https://www.karlstadinnebandy.se/ |
-| Karlstad – Karlstad Konståkningsklubb | unverified | https://www.karlstadkf.se/ |
-| Karlstad – Karlstad Klätterklubb | unverified | https://www.karlstadklatterklubb.se/ |
+| Karlstad – Karlstad Konståkningsklubb | changed | https://www.karlstadkf.se/ |
 | Forshaga – Alla Kvinnors Hus Karlstad | unverified | https://www.karlstadkvinnojour.se/ |
 | Karlstad – GF Helios | changed | https://www.karlstadsgymnasterna.se/start/?ID=212377 |
 | Karlstad – Karlstads Hembygdsförening | unverified | https://www.karlstadshembygd.se/ |
 | Karlstad – Karlstad Simförening | changed | https://www.karlstadsss.com/ |
-| Karlstad – Karlstad Trädgårdsförening | unverified | https://www.karlstadstradgardssallskap.se/ |
+| Karlstad – Karlstad Trädgårdsförening | changed | https://www.karlstadstradgardssallskap.se/ |
 | Karlstad – Karlstad Volleyboll | changed | https://www.karlstadsvk.se/ |
 | Karlstad – Karlstad Vattenskidklubb | changed | https://www.karlstadsvsk.se/ |
 | Karlstad – Karlstad Vattenskidklubb | changed | https://www.karlstadsvsk.se/kontakt |
-| Säffle – Kila Östra Bygdegårdsförening | unverified | https://www.karrholmen.se/ |
+| Säffle – Kila Östra Bygdegårdsförening | changed | https://www.karrholmen.se/ |
 | Kristinehamn – Kristinehamns Bordtennisförening | changed | https://www.kbtf.se/ |
 | Karlstad – Karlstad Curlingklubb | changed | https://www.kck.se/ |
 | Kristinehamn – KIBF/Eagles | unverified | https://www.kibf-eagles.com/ |
-| Kil – Kils Brukshundklubb | unverified | https://www.kilsbhk.com/ |
 | Kil – Kils AIK Friidrott | changed | https://www.kilsfriidrott.se/ |
 | Kil – Kils Golfklubb | changed | https://www.kilsgk.se/ |
-| Kil – Kils Golfrestaurang; Kils Golfrestaurang | unverified | https://www.kilsgolfrestaurang.se/ |
+| Kil – Kils Golfrestaurang; Kils Golfrestaurang | changed | https://www.kilsgolfrestaurang.se/ |
 | Kil – Stora Kils Hembygdsförening | changed | https://www.kilshembygdsgard.se/ |
 | Kils Hotell & Restaurang | changed | https://www.kilshotell.com/ |
 | Kil – Kils Slalomklubb | changed | https://www.kilsslk.com/ |
 | Kil – Kils Tennisklubb | changed | https://www.kilstk.se/ |
 | Karlstad – Karlstad Jaktskytteklubb | changed | https://www.kjsk.se/ |
-| Arvika – Klässbols Båtklubb | unverified | https://www.klassbolsbatklubb.se/ |
 | Kristinehamn – Kristinehamn Nostalgi & nutid | changed | https://www.knn.nu/ |
 | Arvika – Knöppelåsens Ryttarsällskap | changed | https://www.knoppelasensryttarsallskap.com/ |
 | Eda – Hembygdsföreningen Köla Stämma | unverified | https://www.kolahembygd.se/ |
@@ -1154,7 +1102,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – Korpen Arvika-Eda | changed | https://www.korpen.se/korpenarvikaeda/ |
 | Hagfors – Korpen Hagfors | changed | https://www.korpen.se/korpenhagfors |
 | Karlstad – Karlstad Korpen | changed | https://www.korpen.se/korpenkarlstad/ |
-| Färgelanda – Kreativt Forum | unverified | https://www.kreativtforum.se/ |
 | ; Krisinformation.se | changed | https://www.krisinformation.se/ |
 | Strömmen har försvunnit | changed | https://www.krisinformation.se/forbered-dig/stromavbrott/sa-forbereder-du-dig-for-stromavbrott/ |
 | SE-Alert | changed | https://www.krisinformation.se/nyheter/2026/juli/se-alert---nu-har-det-inforts/ |
@@ -1200,7 +1147,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Åmål – IF Viken | changed | https://www.laget.se/ifviken |
 | Årjäng – Dam; Årjäng – Töcksfors IF; Årjäng – Ungdom | changed | https://www.laget.se/tocksforsif1 |
 | Åmål – Tösse IF innebandy | changed | https://www.laget.se/tosseif-ibherr |
-| Bengtsfors – Långeds garderob | unverified | https://www.langedsgarderob.se/ |
 | Lantmäteriet | changed | https://www.lantmateriet.se/ |
 | Arvika – Historiska Föreningen Lindorme | broken | https://www.lindorme.se/ |
 | Forshaga – Lions club Forshaga | unverified | https://www.lions101b.se/LC-Forshaga.html |
@@ -1208,7 +1154,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hammarö – Equmenia Hammarö | unverified | https://www.lovnaskyrkan.se/ |
 | Karlstad – Väse LRF-avdelning | changed | https://www.lrf.se/nyheter/fran-avverkning-till-gallring-praktisk-skogsskotsel-i-falt/ |
 | Säffle – Luröskärgårdens Natur och Kulturförening | unverified | https://www.luronok.se/ |
-| Maleon Fastigheter AB | unverified | https://www.maleonfastigheter.se/lediga-lagenheter/ |
 | Hagfors – Mallbackens IF | unverified | https://www.mallbackensif.com/ |
 | Arvika – Mangskogs Hembygdsförening | unverified | https://www.mangskogshembygdsforening.se/ |
 | Åmål – Andrén Motor AB | changed | https://www.meca.se/hitta-verkstad/amal/eije-petterssons-bil-ab |
@@ -1218,7 +1163,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Grums – Mekonomen Bilverkstad Grums | changed | https://www.mekonomen.se/butik-bilverkstad/grums/sveagatan-158-at3305-013/ |
 | Mellerud | changed | https://www.mellerud.se/ |
 | Mellerud – Melleruds Båtklubb | changed | https://www.mellerudsbatklubb.com/ |
-| Mellerud – Melleruds Fotoklubb | unverified | https://www.mellerudsfk.se/ |
 | Mellerud – Melleruds IF | changed | https://www.mellerudsif.se/ |
 | Mellerud – Melleruds Ridklubb | changed | https://www.mellerudsridklubb.com/ |
 | Färgelanda – A F Elteknik; Färgelanda – Tellans Byggtjänst | changed | https://www.merinfo.se/bygg-besiktningsarbeten/fargelanda/foretag/5 |
@@ -1237,10 +1181,9 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Storfors – Claussons Rörservice AB; Storfors – P-EL AB; Storfors – Stegelvikens Bygg AB | changed | https://www.merinfo.se/vvs-elinstallationer/storfors/foretag/1 |
 | Torsby – Rinns Bygg & Entreprenad AB; Torsby – Uppvalls Elektriska AB | changed | https://www.merinfo.se/vvs-elinstallationer/torsby/foretag |
 | Torsby – VVS-Arbeten i Torsby AB | changed | https://www.merinfo.se/vvs-elinstallationer/torsby/foretag/1 |
-| Arvika – Arvika MHF Motorförarnas Helnykterhets Förbund | changed | https://www.mhf.se/ |
+| Arvika – Arvika MHF Motorförarnas Helnykterhets Förbund | unverified | https://www.mhf.se/ |
 | Migrationsverket | changed | https://www.migrationsverket.se/ |
 | Arvika – Gunnarskogs Missionsförsamling | unverified | https://www.missionskyrkan.se/gunnarskog |
-| Mellerud – Föreningen Järnvägshistoria i Dalsland | unverified | https://www.modelltog.net/fjid/ |
 | Munkfors; Munkfors – Munkfors kommun; Munkfors – Snöröjning och gator | changed | https://www.munkfors.se/ |
 | Munkfors; Munkfors – Änghedens återvinningscentral | changed | https://www.munkfors.se/boende-miljo-trafik/avfallshantering/ |
 | Munkfors; Munkfors – Adressbaserad sophämtning; Munkfors – Slam och VA-drift; Munkfors – Sorteringsguide; Munkfors – Tre återvinningsstationer | changed | https://www.munkfors.se/boende-miljo-trafik/avfallshantering/appen-avfall-och-va/ |
@@ -1259,16 +1202,14 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Mellerud – Närhälsan Mellerud rehabmottagning | changed | https://www.narhalsan.se/hitta-mottagning/mellerud/narhalsan-mellerud-rehabmottagning/ |
 | Arvika – Naturfotograferna Arvika | unverified | https://www.naturfotografernaarvika.se/ |
 | Hammarö – Neuro Karlstad med omnejd | changed | https://www.neuro.se/karlstad |
-| Nils Holgerssons Värdshus; Sunne – Nils Holgerssons Värdshus | unverified | https://www.nilsholgerssonswardshus.se/lunch/ |
+| Nils Holgerssons Värdshus; Sunne – Nils Holgerssons Värdshus | changed | https://www.nilsholgerssonswardshus.se/lunch/ |
 | Hammarö – Nolgårds Idrottsklubb | unverified | https://www.nolgardsik.com/ |
 | Årjäng – Nordmarkens Motor | unverified | https://www.nordmarkens-motor.se/ |
-| Nordmarksbygden | unverified | https://www.nordmarksbygden.se/nb/ |
 | Årjäng – Nordmarkens Pistolskytteklubb | changed | https://www.npsk.se/ |
 | Forshaga – NSF Scoutkår i Forshaga | unverified | https://www.nsf-forshaga.se/ |
 | Karlstad – Karlstad NSF Scoutkår | changed | https://www.nsf.scout.se/karer/karlstad-scoutkar/ |
 | Bengtsfors – Odéon Bio & Teater/ IOGT Klipprosen | changed | https://www.odeon.nu/ |
 | Forshaga – Östra Deje Idrottsklubb | changed | https://www.odik.se/ |
-| Eda – Orienteringsklubben Hierne | unverified | https://www.okhierne.se/ |
 | Kil – OKQ8 Kil Stenåsen | changed | https://www.okq8.se/hitta-station/kil/kil-stenasen/ |
 | Hammarö – OK Tyr | changed | https://www.oktyr.se/ |
 | Åmål – KM Lack AB; Åmål – Kellgrens Optik | unverified | https://www.opendi.se/amal/F/f-oretagsregister.html |
@@ -1284,7 +1225,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – Progress Löparklubb | changed | https://www.progress.se/ |
 | Eda – PRO Köla | unverified | https://www.prokola.se/ |
 | Karlstad – Psoriasisförbundet Värmland | changed | https://www.psoriasisforbundet.se/varmland/ |
-| Arvika – Rackstads Ideella Kvarnförening | unverified | https://www.rackstadkvarnforening.se/ |
 | Arvika – Ideella Föreningen Rackstadmuseet | changed | https://www.rackstadmuseet.se/ |
 | Karlstad – Rädda Barnen Karlstad | changed | https://www.raddabarnen.se/ |
 | Eda – FC Bygg AB | unverified | https://www.ratsit.se/5568217664-FC_Bygg_AB |
@@ -1300,22 +1240,18 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Arvika – Arvikabygdens rödakorskrets | changed | https://www.rodakorset.se/ort/varmland/arvika-kommun/ |
 | Munkfors – Röda Korset Munkfors Rödakorskrets | changed | https://www.rodakorset.se/ort/varmland/munkfors-kommun/ |
 | Mellerud – Roslinds Optik | changed | https://www.roslindsoptik.se/ |
-| Säffle – RSMH Säffle | unverified | https://www.rsmhsaffle.se/ |
 | Forshaga – Rudshult Byggnadsvård AB | changed | https://www.rudshultbyggnadsvard.se/ |
 | Säffle – Säffle-Åmål Dykarklubb | unverified | https://www.sadk.nu/ |
 | Säffle | changed | https://www.saffle.se/ |
 | Säffle – Säffle Basketclub | changed | https://www.safflebc.se/ |
 | Säffle – Säffle IBF | changed | https://www.saffleibf.se/ |
 | Säffle – Säffle Karateklubb | changed | https://www.safflekarateklubb.se/ |
-| Säffle – Säffle Konstförening | unverified | https://www.safflekonstforening.se/ |
-| Säffle – Säffle Pistolskytteklubb | unverified | https://www.safflepk.se/ |
+| Säffle – Säffle Konstförening | changed | https://www.safflekonstforening.se/ |
 | Säffle – Säffle Simsällskap | changed | https://www.saffless.se/ |
 | Arvika – Västra Värmlands Fornminnesförening | unverified | https://www.sagudden.se/ |
-| Arvika – Saknade Barn | unverified | https://www.saknadebarn.nu/ |
 | Grums – Sandt Städservice AB | unverified | https://www.sandtstadservice.se/ |
 | Åmål – SÅ Volley | changed | https://www.savolley.se/ |
 | Säffle – Säffle Schackklubb | unverified | https://www.sefflesk.se/ |
-| Arvika – Semnebyns Bygdegårdsförening | unverified | https://www.semnebyn.se/ |
 | Arvika – Sensus Studieförbund; Hammarö – Sensus studieförbund, distrikt västra Sverige, enhet Värmland; Kristinehamn – Sensus studieförbund region västra Sverige | changed | https://www.sensus.se/ |
 | Karlstad – SIF Armsport Karlstad | changed | https://www.sifarmsport.se/ |
 | Årjäng – Sillebottens Byalag | unverified | https://www.sillebotten.se/ |
@@ -1330,8 +1266,8 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Hammarö – Skoghalls BTK; Hammarö – Skoghalls Bordtennisklubb | changed | https://www.skoghallsbtk.se/ |
 | Hammarö – Skoghallsfolketshus | changed | https://www.skoghallsfolketshus.se/ |
 | Hammarö – Skoghalls Innebandyklubb; Hammarö – Skoghalls Innebandyklubb Utveckling | unverified | https://www.skoghallsinnebandy.se/ |
+| Hammarö – Skoghalls Musikkår | unverified | https://www.skoghallsmusikkar.se/ |
 | Kil | changed | https://www.skolmat.info/api/public/matsedlar/F943DCD2-B218-47EF-8BC9-C683010685A0/rss?limit=7 |
-| Grums – Slottsbrons Musikkår | unverified | https://www.slottsbronsmusikkar.se/ |
 | Karlstad – DHR Karlstadsavdelningen | changed | https://www.smartakartan.se/karlstad/dhrs-loppis/ |
 | Eda – SMK Eda | changed | https://www.smkeda.se/ |
 | Karlstad – Sörmons ridklubb | changed | https://www.smrk.se/ |
@@ -1355,7 +1291,6 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Kristinehamn – SPF seniorerna Bro | changed | https://www.spfseniorerna.se/spfbro |
 | Hammarö – Synskadades Riksförbund Karlstad med omnejd | changed | https://www.srf.nu/Karlstad |
 | Hammarö – Skoghalls Schackklubb | unverified | https://www.sskh.se/ |
-| Arvika – Stefan på Statt | unverified | https://www.stefanpastatt.se/mat-dryck/dagens-lunch/ |
 | Stiftelsen Björkåsen | changed | https://www.stiftelsenbjorkasen.se/ |
 | Bengtsfors – Stigsökarna | changed | https://www.stigsokarna.se/ |
 | Storfors; Storfors – Snöröjning och prioriteringar; Storfors – Storfors kommun; Storfors – Teknisk felanmälan; Storfors – Vatten och avlopp | changed | https://www.storfors.se/ |
@@ -1454,19 +1389,16 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Eda – Valfjällets slalomklubb; Eda – hm falken | changed | https://www.valfjalletsslk.se/ |
 | Kristinehamn – ABF | unverified | https://www.varmland.abf.se/ |
 | Arvika – Brottsofferjouren Värmland; Hammarö – Brottsoffersjouren Värmland | unverified | https://www.varmland.boj.se/ |
-| Arvika – Konstrundan Värmlands Hjärta | unverified | https://www.varmlandshjarta.net/ |
 | Arvika – Föreningen Värmländsk Kultur; Karlstad – Föreningen Värmländsk Kultur | unverified | https://www.varmlandsk-kultur.com/ |
 | Karlstad – Värmlands Författarsällskap | unverified | https://www.varmlandskaforfattarsallskapet.se/ |
 | Karlstad – Värmlands Kattklubb | changed | https://www.varmlandskattklubb.se/ |
-| Arvika – Värmlands Kaninhopparförening | unverified | https://www.varmlandskh.se/ |
-| Arvika – Värmlands Spelmansförbund; Karlstad – Värmlands Spelmansförbund | unverified | https://www.varmlandsspelmansforbund.se/ |
-| Karlstad – Värmlands Spelmansförbund | unverified | https://www.varmlandsspelmansforbund.se/kontakt/ |
+| Arvika – Värmlands Spelmansförbund; Karlstad – Värmlands Spelmansförbund | changed | https://www.varmlandsspelmansforbund.se/ |
 | Åmål – Åmåls Actionpark | changed | https://www.vastsverige.com/amal/produkter/amal-actionpark/ |
 | Åmål – Åmåls Tennisklubb | changed | https://www.vastsverige.com/amal/produkter/amals-tennisklubb/ |
 | Dals-Ed – Tresticklans nationalpark | changed | https://www.vastsverige.com/dalsed/produkter/tresticklan-nationalpark/ |
 | Dals-Ed – Visit Dalsland – Dals-Ed; Visit Dalsland – Dals-Ed | changed | https://www.vastsverige.com/dalsland/destinationer/dals-ed/ |
 | Färgelanda – Visit Dalsland – Färgelanda; Visit Dalsland – Färgelanda | changed | https://www.vastsverige.com/dalsland/fargelanda/ |
-| Mellerud – Veteran Classic Dalsland | unverified | https://www.veteranclassic.se/ |
+| Mellerud – Veteran Classic Dalsland | changed | https://www.veteranclassic.se/ |
 | Arvika – Villaägarna i Västra Värmland | broken | https://www.villaagarna.se/varmland |
 | Arvika – Konstrundan Värmlands Hjärta | broken | https://www.visitvarmland.com/arvika/evenemang/utstallning/konstrundan-varmlands-hjarta |
 | Eda – Evenemang i Eda; Evenemang i Eda | changed | https://www.visitvarmland.com/eda/evenemang |
@@ -1495,18 +1427,11 @@ Kontrollerad: 2026-12-25T04:40:16+00:00
 | Årjäng – Västra Värmlands förening för funktionell fitness | changed | https://www.vv3f.se/ |
 | Arvika – Västra Värmlands Djurskyddsförening; Eda – Västra Värmlands Djurskyddsförening | changed | https://www.vvdjurskyddsforening.se/ |
 | Arvika – Västvärmlands OK | unverified | https://www.vvok.se/ |
-| Hammarö – VVS Partner i Karlstad AB | unverified | https://www.vvs-karlstad.se/ |
-| Arvika – Sällskapet Wermlänningarne | unverified | https://www.warmlanningarna.org/ |
-| Arvika – MK Team Westom | unverified | https://www.westom.se/ |
-| Arvika – Wermland Western Riders | unverified | https://www.wwr.se/ |
 | Årjäng – XL-BYGG Årjäng | changed | https://www.xlbygg.se/butiker/xl-bygg-arjang/ |
 | Säffle – Säffle Ridklubb | changed | https://www.xn--sfflerk-5wa.se/ |
 | Torsby – NordVärmlands Släktforskarförening | changed | https://www.xn--slktitorsby-m8a.se/ |
 | Arvika – Stavnäs Idrottsklubb | unverified | https://www.xn--stavnsik-4za.se/ |
-| Åmål – Ida Bäckmansällskapet | unverified | https://xn--idabckmannsllskapet-jwbh.se/ |
-| Eda – Köla fotoklubb | unverified | https://xn--klafotoklubb-4ib.se/ |
-| Eda – Källmans Konditori; Källmans Konditori | unverified | https://xn--kllmans-5wa.se/lunch/ |
-| Åmål – Åmåls Brukshundklubb | unverified | https://xn--mlsbrukshundklubb-7qbb.se/ |
+| Eda – Källmans Konditori; Källmans Konditori | changed | https://xn--kllmans-5wa.se/lunch/ |
 
 ## Innehåll och uppdateringar
 
@@ -1529,20 +1454,6 @@ Hagfors – Restaurang Ferrum: Aktuell veckomeny kunde inte verifieras. Ingen ny
 Munkfors – Mäster Fälling: Aktuell veckomeny kunde inte verifieras. Ingen ny meny gissas.
 Torsby – Restaurang Sahlströmsgården: Aktuell veckomeny kunde inte verifieras. Ingen ny meny gissas.
 Dals-Ed – Eds Bowlinghall: Aktuell veckomeny kunde inte verifieras. Ingen ny meny gissas.
-Åmål – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Bengtsfors – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Mellerud – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Arvika – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Grums – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Eda – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Filipstad – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Forshaga – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Karlstad – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Kil – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Kristinehamn – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Munkfors – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Storfors – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
-Sunne – Skolmat: Ingen verifierad skolmatsrad för dagens datum. Lov/stängning kan vara orsaken; kontrollera källan.
 
 ## Automatiska uppdateringar
 
