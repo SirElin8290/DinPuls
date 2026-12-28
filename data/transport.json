@@ -1,6 +1,6 @@
 {
   "version": "0.21.3",
-  "generatedAt": "2026-12-28T02:43:53+00:00",
+  "generatedAt": "2026-12-28T02:57:03+00:00",
   "source": "Trafiklab",
   "sourceUrl": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/timetables/",
   "partial": false,
@@ -147,7 +147,7 @@
           "name": "Säffle station",
           "alerts": [],
           "lookupTime": "2026-12-27T22:11+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-28T00:11+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -162,8 +162,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A",
-              "stale": true
+              "platform": "A"
             },
             {
               "mode": "train",
@@ -308,8 +307,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "A",
-              "stale": true
+              "platform": "A"
             },
             {
               "mode": "bus",
@@ -993,9 +991,11 @@
         {
           "id": "740000217",
           "name": "Grums station",
-          "alerts": [],
+          "alerts": [
+            "Linje 801: Hållplats Biltema stängs i riktning mot Grums från 2 november"
+          ],
           "lookupTime": "2026-12-27T22:41+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-28T00:41+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1010,8 +1010,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "E",
-              "stale": true
+              "platform": "E"
             },
             {
               "mode": "bus",
@@ -1315,7 +1314,7 @@
           "name": "Sunne station",
           "alerts": [],
           "lookupTime": "2026-12-27T23:52+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-28T01:52+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -1330,8 +1329,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "1",
-              "stale": true
+              "platform": "1"
             },
             {
               "mode": "train",
@@ -1343,8 +1341,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "T",
-              "stale": true
+              "platform": "T"
             },
             {
               "mode": "train",
@@ -1574,7 +1571,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1658,8 +1656,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "O",
-              "stale": true
+              "platform": "O"
             },
             {
               "mode": "bus",
@@ -1671,8 +1668,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "C",
-              "stale": true
+              "platform": "C"
             },
             {
               "mode": "bus",
@@ -1962,6 +1958,18 @@
               "operator": "Värmlandstrafik",
               "scheduled": "2026-12-28T04:29:00+01:00",
               "realtime": "2026-12-28T04:29:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "B"
+            },
+            {
+              "mode": "bus",
+              "line": "602",
+              "direction": "Forshaga",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-28T04:54:00+01:00",
+              "realtime": "2026-12-28T04:54:00+01:00",
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
@@ -2441,7 +2449,7 @@
           "name": "Filipstad busstation",
           "alerts": [],
           "lookupTime": "2026-12-27T21:11+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-27T23:11+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -2456,8 +2464,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "C",
-              "stale": true
+              "platform": "C"
             },
             {
               "mode": "bus",
@@ -2562,7 +2569,7 @@
           "name": "Hagfors busstation",
           "alerts": [],
           "lookupTime": "2026-12-27T21:25+01:00",
-          "retained": true,
+          "retained": false,
           "nextSearchAfter": "2026-12-27T23:25+01:00",
           "engineVersion": "0.21.3",
           "error": null,
@@ -2577,8 +2584,7 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "B",
-              "stale": true
+              "platform": "B"
             },
             {
               "mode": "bus",
@@ -2805,6 +2811,30 @@
               "isRealtime": false,
               "canceled": false,
               "platform": "B"
+            },
+            {
+              "mode": "train",
+              "line": "74",
+              "direction": "Karlstad",
+              "operator": "Värmlandstrafik",
+              "scheduled": "2026-12-28T04:54:00+01:00",
+              "realtime": "2026-12-28T04:54:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "T"
+            },
+            {
+              "mode": "train",
+              "line": "74",
+              "direction": "Karlstads central",
+              "operator": "Vy Tåg",
+              "scheduled": "2026-12-28T04:54:00+01:00",
+              "realtime": "2026-12-28T04:54:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "1"
             },
             {
               "mode": "bus",
