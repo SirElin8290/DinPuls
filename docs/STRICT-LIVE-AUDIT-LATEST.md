@@ -1,42 +1,42 @@
 # DinPuls – STRICT LIVE v4 audit
 
-Genererad: 2026-12-27T21:41:16+01:00
+Genererad: 2026-12-28T02:03:37+01:00
 Datakälla: 39 livefiler, 0 repo-fallback.
 Kalibreringskommun: Åmål.
 
 Fasta numeriska miniminivåer används inte som statusgrindar. GREEN blockeras av tekniska fel eller dokumenterade kända väsentliga luckor enligt v4.
 
-## Resultat: 16 GREEN / 5 YELLOW / 0 RED
+## Resultat: 15 GREEN / 6 YELLOW / 0 RED
 
-**GREEN:** Åmål, Årjäng, Mellerud, Arvika, Grums, Säffle, Dals-Ed, Eda, Filipstad, Forshaga, Hagfors, Hammarö, Karlstad, Kristinehamn, Sunne, Torsby
+**GREEN:** Åmål, Årjäng, Mellerud, Arvika, Grums, Säffle, Eda, Filipstad, Forshaga, Hagfors, Hammarö, Karlstad, Kristinehamn, Sunne, Torsby
 
-**YELLOW:** Bengtsfors, Färgelanda, Kil, Munkfors, Storfors
+**YELLOW:** Bengtsfors, Dals-Ed, Färgelanda, Kil, Munkfors, Storfors
 
 **RED:** inga
 
 | Kommun | Totalstatus | Jobb | Bostäder | Event | Nyheter | Vård | Service | Lunch | Fritid | Föreningar |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Åmål | 🟢 GREEN | 35 | 54 | 8 | 22 / 22 färska | 19 / 8 kat | 17 / 5 kat | 3 | 28 | 27 |
-| Årjäng | 🟢 GREEN | 43 | 5 | 16 | 9 / 9 färska | 8 / 5 kat | 11 / 4 kat | 1 | 37 | 30 |
+| Årjäng | 🟢 GREEN | 43 | 5 | 15 | 9 / 9 färska | 8 / 5 kat | 11 / 4 kat | 1 | 37 | 30 |
 | Bengtsfors | 🟡 YELLOW | 25 | 31 | 0 | 22 / 22 färska | 16 / 10 kat | 16 / 10 kat | 1 | 27 | 18 |
 | Mellerud | 🟢 GREEN | 28 | 25 | 7 | 13 / 13 färska | 7 / 4 kat | 15 / 4 kat | 3 | 46 | 17 |
-| Arvika | 🟢 GREEN | 79 | 6 | 65 | 47 / 47 färska | 30 / 8 kat | 21 / 11 kat | 5 | 146 | 75 |
-| Grums | 🟢 GREEN | 25 | 16 | 12 | 21 / 21 färska | 12 / 6 kat | 11 / 7 kat | 1 | 38 | 30 |
-| Säffle | 🟢 GREEN | 43 | 16 | 56 | 46 / 46 färska | 17 / 7 kat | 16 / 4 kat | 4 | 37 | 28 |
-| Dals-Ed | 🟢 GREEN | 6 | 16 | 12 | 1 / 1 färska | 9 / 7 kat | 12 / 8 kat | 1 | 13 | 3 |
+| Arvika | 🟢 GREEN | 79 | 6 | 62 | 49 / 49 färska | 30 / 8 kat | 21 / 11 kat | 5 | 146 | 75 |
+| Grums | 🟢 GREEN | 25 | 16 | 11 | 21 / 21 färska | 12 / 6 kat | 11 / 7 kat | 1 | 38 | 30 |
+| Säffle | 🟢 GREEN | 43 | 16 | 53 | 47 / 47 färska | 17 / 7 kat | 16 / 4 kat | 4 | 37 | 28 |
+| Dals-Ed | 🟡 YELLOW | 6 | 16 | 10 | 0 / 0 färska | 9 / 7 kat | 12 / 8 kat | 1 | 13 | 3 |
 | Eda | 🟢 GREEN | 32 | 47 | 8 | 18 / 18 färska | 13 / 7 kat | 12 / 7 kat | 2 | 21 | 23 |
-| Filipstad | 🟢 GREEN | 17 | 46 | 9 | 18 / 18 färska | 8 / 5 kat | 14 / 8 kat | 2 | 10 | 7 |
-| Forshaga | 🟢 GREEN | 22 | 4 | 32 | 8 / 8 färska | 11 / 6 kat | 13 / 13 kat | 1 | 26 | 21 |
-| Färgelanda | 🟡 YELLOW | 13 | 5 | 0 | 7 / 7 färska | 9 / 8 kat | 8 / 5 kat | 1 | 11 | 17 |
-| Hagfors | 🟢 GREEN | 31 | 17 | 22 | 20 / 20 färska | 13 / 8 kat | 12 / 7 kat | 3 | 15 | 20 |
-| Hammarö | 🟢 GREEN | 29 | 2 | 2 | 9 / 9 färska | 10 / 7 kat | 8 / 5 kat | 3 | 42 | 23 |
-| Karlstad | 🟢 GREEN | 93 | 64 | 80 | 66 / 66 färska | 36 / 10 kat | 13 / 6 kat | 3 | 146 | 43 |
+| Filipstad | 🟢 GREEN | 17 | 46 | 8 | 16 / 16 färska | 8 / 5 kat | 14 / 8 kat | 2 | 10 | 7 |
+| Forshaga | 🟢 GREEN | 22 | 4 | 32 | 9 / 9 färska | 11 / 6 kat | 13 / 13 kat | 1 | 26 | 21 |
+| Färgelanda | 🟡 YELLOW | 13 | 5 | 0 | 8 / 8 färska | 9 / 8 kat | 8 / 5 kat | 1 | 11 | 17 |
+| Hagfors | 🟢 GREEN | 31 | 17 | 21 | 20 / 20 färska | 13 / 8 kat | 12 / 7 kat | 3 | 15 | 20 |
+| Hammarö | 🟢 GREEN | 29 | 2 | 1 | 9 / 9 färska | 10 / 7 kat | 8 / 5 kat | 3 | 42 | 23 |
+| Karlstad | 🟢 GREEN | 93 | 64 | 76 | 67 / 67 färska | 36 / 10 kat | 13 / 6 kat | 3 | 146 | 43 |
 | Kil | 🟡 YELLOW | 25 | 3 | 0 | 17 / 17 färska | 10 / 4 kat | 18 / 5 kat | 3 | 21 | 19 |
-| Kristinehamn | 🟢 GREEN | 83 | 12 | 80 | 26 / 26 färska | 6 / 4 kat | 9 / 6 kat | 1 | 56 | 20 |
+| Kristinehamn | 🟢 GREEN | 83 | 12 | 76 | 26 / 26 färska | 6 / 4 kat | 9 / 6 kat | 1 | 56 | 20 |
 | Munkfors | 🟡 YELLOW | 6 | 0 | 18 | 12 / 12 färska | 7 / 6 kat | 7 / 5 kat | 1 | 14 | 13 |
-| Storfors | 🟡 YELLOW | 5 | 4 | 80 | 24 / 24 färska | 5 / 5 kat | 8 / 6 kat | 0 | 17 | 3 |
+| Storfors | 🟡 YELLOW | 5 | 4 | 80 | 23 / 23 färska | 5 / 5 kat | 8 / 6 kat | 0 | 17 | 3 |
 | Sunne | 🟢 GREEN | 33 | 12 | 33 | 26 / 26 färska | 16 / 6 kat | 16 / 5 kat | 4 | 7 | 11 |
-| Torsby | 🟢 GREEN | 35 | 23 | 52 | 14 / 14 färska | 7 / 6 kat | 9 / 5 kat | 3 | 15 | 26 |
+| Torsby | 🟢 GREEN | 35 | 23 | 49 | 15 / 15 färska | 7 / 6 kat | 9 / 5 kat | 3 | 15 | 26 |
 
 ## Blockerare per kommun
 
@@ -61,8 +61,8 @@ Ingen känd väsentlig lucka eller teknisk blockerare. Kommunen når v4 GREEN.
 ### Säffle — 🟢 GREEN
 Ingen känd väsentlig lucka eller teknisk blockerare. Kommunen når v4 GREEN.
 
-### Dals-Ed — 🟢 GREEN
-Ingen känd väsentlig lucka eller teknisk blockerare. Kommunen når v4 GREEN.
+### Dals-Ed — 🟡 YELLOW
+- **Nyheter:** 🟡 — lokala aktuella nyheter saknas (0 / 0 färska)
 
 ### Eda — 🟢 GREEN
 Ingen känd väsentlig lucka eller teknisk blockerare. Kommunen når v4 GREEN.
