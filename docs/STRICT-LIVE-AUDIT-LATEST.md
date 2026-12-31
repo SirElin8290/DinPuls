@@ -1,6 +1,6 @@
 # DinPuls – STRICT LIVE v4 audit
 
-Genererad: 2026-12-31T03:40:22+01:00
+Genererad: 2026-12-31T11:50:55+01:00
 Datakälla: 39 livefiler, 0 repo-fallback.
 Kalibreringskommun: Åmål.
 
@@ -16,23 +16,23 @@ Fasta numeriska miniminivåer används inte som statusgrindar. GREEN blockeras a
 
 | Kommun | Totalstatus | Jobb | Bostäder | Event | Nyheter | Vård | Service | Lunch | Fritid | Föreningar |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Åmål | 🟢 GREEN | 32 | 59 | 7 | 22 / 22 färska | 19 / 8 kat | 17 / 5 kat | 3 | 28 | 27 |
-| Årjäng | 🟢 GREEN | 44 | 8 | 12 | 11 / 11 färska | 8 / 5 kat | 11 / 4 kat | 1 | 37 | 30 |
+| Åmål | 🟢 GREEN | 32 | 59 | 7 | 21 / 21 färska | 19 / 8 kat | 17 / 5 kat | 3 | 28 | 27 |
+| Årjäng | 🟢 GREEN | 44 | 8 | 13 | 11 / 11 färska | 8 / 5 kat | 11 / 4 kat | 1 | 37 | 30 |
 | Bengtsfors | 🟡 YELLOW | 27 | 1 | 0 | 21 / 21 färska | 16 / 10 kat | 16 / 10 kat | 1 | 27 | 18 |
 | Mellerud | 🟢 GREEN | 29 | 23 | 5 | 11 / 11 färska | 7 / 4 kat | 15 / 4 kat | 3 | 46 | 17 |
-| Arvika | 🟢 GREEN | 81 | 2 | 59 | 45 / 45 färska | 30 / 8 kat | 21 / 11 kat | 5 | 146 | 75 |
-| Grums | 🟢 GREEN | 24 | 15 | 9 | 19 / 19 färska | 12 / 6 kat | 11 / 7 kat | 1 | 38 | 30 |
+| Arvika | 🟢 GREEN | 81 | 1 | 60 | 45 / 45 färska | 30 / 8 kat | 21 / 11 kat | 5 | 146 | 75 |
+| Grums | 🟢 GREEN | 24 | 15 | 8 | 20 / 20 färska | 12 / 6 kat | 11 / 7 kat | 1 | 38 | 30 |
 | Säffle | 🟢 GREEN | 43 | 13 | 54 | 45 / 45 färska | 17 / 7 kat | 16 / 4 kat | 4 | 37 | 28 |
 | Dals-Ed | 🟢 GREEN | 6 | 16 | 9 | 2 / 2 färska | 9 / 7 kat | 12 / 8 kat | 1 | 13 | 3 |
 | Eda | 🟢 GREEN | 31 | 46 | 6 | 12 / 12 färska | 13 / 7 kat | 12 / 7 kat | 2 | 21 | 23 |
-| Filipstad | 🟢 GREEN | 16 | 43 | 6 | 24 / 24 färska | 8 / 5 kat | 14 / 8 kat | 2 | 10 | 7 |
+| Filipstad | 🟢 GREEN | 16 | 43 | 7 | 24 / 24 färska | 8 / 5 kat | 14 / 8 kat | 2 | 10 | 7 |
 | Forshaga | 🟢 GREEN | 22 | 8 | 45 | 8 / 8 färska | 11 / 6 kat | 13 / 13 kat | 1 | 26 | 21 |
-| Färgelanda | 🟡 YELLOW | 12 | 5 | 0 | 4 / 4 färska | 9 / 8 kat | 8 / 5 kat | 1 | 11 | 17 |
-| Hagfors | 🟢 GREEN | 30 | 17 | 23 | 24 / 24 färska | 13 / 8 kat | 12 / 7 kat | 3 | 15 | 20 |
+| Färgelanda | 🟡 YELLOW | 12 | 6 | 0 | 4 / 4 färska | 9 / 8 kat | 8 / 5 kat | 1 | 11 | 17 |
+| Hagfors | 🟢 GREEN | 30 | 17 | 24 | 24 / 24 färska | 13 / 8 kat | 12 / 7 kat | 3 | 15 | 20 |
 | Hammarö | 🟢 GREEN | 25 | 2 | 2 | 7 / 7 färska | 10 / 7 kat | 8 / 5 kat | 3 | 42 | 23 |
-| Karlstad | 🟢 GREEN | 94 | 58 | 75 | 61 / 61 färska | 36 / 10 kat | 13 / 6 kat | 3 | 146 | 43 |
-| Kil | 🟡 YELLOW | 25 | 4 | 0 | 14 / 14 färska | 10 / 4 kat | 18 / 5 kat | 3 | 21 | 19 |
-| Kristinehamn | 🟢 GREEN | 84 | 12 | 74 | 18 / 18 färska | 6 / 4 kat | 9 / 6 kat | 1 | 56 | 20 |
+| Karlstad | 🟢 GREEN | 94 | 59 | 80 | 62 / 62 färska | 36 / 10 kat | 13 / 6 kat | 3 | 146 | 43 |
+| Kil | 🟡 YELLOW | 25 | 3 | 0 | 14 / 14 färska | 10 / 4 kat | 18 / 5 kat | 3 | 21 | 19 |
+| Kristinehamn | 🟢 GREEN | 84 | 12 | 80 | 15 / 15 färska | 6 / 4 kat | 9 / 6 kat | 1 | 56 | 20 |
 | Munkfors | 🟡 YELLOW | 7 | 0 | 16 | 9 / 9 färska | 7 / 6 kat | 7 / 5 kat | 1 | 14 | 13 |
 | Storfors | 🟡 YELLOW | 5 | 4 | 80 | 15 / 15 färska | 5 / 5 kat | 8 / 6 kat | 0 | 17 | 3 |
 | Sunne | 🟢 GREEN | 37 | 12 | 32 | 28 / 28 färska | 16 / 6 kat | 16 / 5 kat | 4 | 7 | 11 |
