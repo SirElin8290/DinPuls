@@ -1,6 +1,6 @@
 {
   "version": "0.21.3",
-  "generatedAt": "2027-01-01T23:12:07+00:00",
+  "generatedAt": "2027-01-01T23:27:35+00:00",
   "source": "Trafiklab",
   "sourceUrl": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/timetables/",
   "partial": false,
@@ -129,7 +129,9 @@
         {
           "id": "740000023",
           "name": "Säffle station",
-          "alerts": [],
+          "alerts": [
+            "Försening på linje 800 mot Grums Säffle Åmål"
+          ],
           "lookupTime": "2027-01-01T21:10+01:00",
           "retained": false,
           "nextSearchAfter": "2027-01-01T23:10+01:00",
@@ -142,8 +144,8 @@
               "direction": "Åmål",
               "operator": "Värmlandstrafik",
               "scheduled": "2027-01-02T00:35:00+01:00",
-              "realtime": "2027-01-02T00:36:53+01:00",
-              "delayMinutes": 2,
+              "realtime": "2027-01-02T00:40:03+01:00",
+              "delayMinutes": 5,
               "isRealtime": true,
               "canceled": false,
               "platform": "F"
@@ -280,23 +282,23 @@
           "id": "740098017",
           "name": "Mellerud",
           "alerts": [],
-          "lookupTime": "2027-01-01T22:25+01:00",
+          "lookupTime": "2027-01-02T00:25+01:00",
           "retained": false,
-          "nextSearchAfter": "2027-01-02T00:25+01:00",
+          "nextSearchAfter": "2027-01-02T02:25+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
             {
-              "mode": "train",
-              "line": "13244",
-              "direction": "Säffle",
-              "operator": "187",
-              "scheduled": "2027-01-02T00:14:00+01:00",
-              "realtime": "2027-01-02T00:14:00+01:00",
+              "mode": "bus",
+              "line": "700",
+              "direction": "Vänersborg",
+              "operator": "Västtrafik",
+              "scheduled": "2027-01-02T09:14:00+01:00",
+              "realtime": "2027-01-02T09:14:00+01:00",
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "A"
             },
             {
               "mode": "bus",
@@ -336,6 +338,18 @@
               "canceled": false,
               "platform": "A",
               "stale": true
+            },
+            {
+              "mode": "bus",
+              "line": "700",
+              "direction": "Ed",
+              "operator": "Västtrafik",
+              "scheduled": "2027-01-02T12:57:00+01:00",
+              "realtime": "2027-01-02T12:57:00+01:00",
+              "delayMinutes": 0,
+              "isRealtime": false,
+              "canceled": false,
+              "platform": "B"
             }
           ]
         }
@@ -952,18 +966,6 @@
           "departures": [
             {
               "mode": "bus",
-              "line": "500",
-              "direction": "Kristinehamn",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2027-01-02T00:15:00+01:00",
-              "realtime": "2027-01-02T00:15:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "D"
-            },
-            {
-              "mode": "bus",
               "line": "850",
               "direction": "Arlanda flygplats",
               "operator": "Vy bus4you",
@@ -1008,7 +1010,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "H"
+              "platform": "H",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1020,7 +1023,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "D"
+              "platform": "D",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1032,7 +1036,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": "G"
+              "platform": "G",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1044,7 +1049,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1056,7 +1062,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             },
             {
               "mode": "bus",
@@ -1068,7 +1075,8 @@
               "delayMinutes": 0,
               "isRealtime": false,
               "canceled": false,
-              "platform": ""
+              "platform": "",
+              "stale": true
             }
           ]
         }
@@ -1089,24 +1097,12 @@
           "departures": [
             {
               "mode": "bus",
-              "line": "900",
-              "direction": "Karlstad",
-              "operator": "Värmlandstrafik",
-              "scheduled": "2027-01-02T00:15:00+01:00",
-              "realtime": "2027-01-02T00:15:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": "B"
-            },
-            {
-              "mode": "bus",
               "line": "902",
               "direction": "Karlstad",
               "operator": "Värmlandstrafik",
               "scheduled": "2027-01-02T00:25:00+01:00",
-              "realtime": "2027-01-02T00:25:07+01:00",
-              "delayMinutes": 0,
+              "realtime": "2027-01-02T00:26:29+01:00",
+              "delayMinutes": 1,
               "isRealtime": true,
               "canceled": false,
               "platform": "A"
@@ -1238,8 +1234,8 @@
               "direction": "Karlstad",
               "operator": "Värmlandstrafik",
               "scheduled": "2027-01-02T00:30:00+01:00",
-              "realtime": "2027-01-02T00:31:08+01:00",
-              "delayMinutes": 1,
+              "realtime": "2027-01-02T00:29:43+01:00",
+              "delayMinutes": 0,
               "isRealtime": true,
               "canceled": false,
               "platform": "A"
@@ -1282,23 +1278,11 @@
           "name": "Kristinehamn station",
           "alerts": [],
           "lookupTime": "2027-01-01T22:25+01:00",
-          "retained": false,
+          "retained": true,
           "nextSearchAfter": "2027-01-02T00:25+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
-            {
-              "mode": "bus",
-              "line": "850",
-              "direction": "Arlanda flygplats",
-              "operator": "Vy bus4you",
-              "scheduled": "2027-01-02T00:15:00+01:00",
-              "realtime": "2027-01-02T00:15:00+01:00",
-              "delayMinutes": 0,
-              "isRealtime": false,
-              "canceled": false,
-              "platform": ""
-            },
             {
               "mode": "bus",
               "line": "850",
@@ -1634,9 +1618,9 @@
           "id": "740000381",
           "name": "Munkfors busstation",
           "alerts": [],
-          "lookupTime": "2027-01-01T23:40+01:00",
-          "retained": false,
-          "nextSearchAfter": "2027-01-02T00:25+01:00",
+          "lookupTime": "2027-01-02T00:25+01:00",
+          "retained": true,
+          "nextSearchAfter": "2027-01-02T01:10+01:00",
           "engineVersion": "0.21.3",
           "error": null,
           "departures": [
@@ -1648,9 +1632,10 @@
               "scheduled": "2027-01-02T00:26:00+01:00",
               "realtime": "2027-01-02T00:27:12+01:00",
               "delayMinutes": 1,
-              "isRealtime": true,
+              "isRealtime": false,
               "canceled": false,
-              "platform": "B"
+              "platform": "B",
+              "stale": true
             },
             {
               "mode": "bus",
